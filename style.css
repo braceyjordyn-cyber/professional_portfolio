@@ -1,7 +1,4 @@
-/* =========================================
-   1. WEBSITE COLORS AND GENERAL STYLING
-========================================= */
-
+/* 1. WEBSITE COLORS AND GENERAL STYLING */
 :root {
     --baby-blue: #B9D8EF;
     --steel-blue: #568CB8;
@@ -13,7 +10,7 @@
     --white: #FFFFFF;
     --body-text: #344D62;
     --border: #D6E4EF;
-    --shadow: 0 12px 35px rgba(24,59,86,.08);
+    --shadow: 0 12px 35px rgba(24, 59, 86, .08);
     --radius: 22px;
 }
 
@@ -36,14 +33,15 @@ body {
     overflow-x: hidden;
 }
 
-/* KEEP THE REST OF YOUR ORIGINAL CSS BELOW */
-h1, h2 {
+h1,
+h2 {
     font-family: "Playfair Display", Georgia, serif;
     color: var(--deep-navy);
     line-height: 1.2;
 }
 
-h3, h4 {
+h3,
+h4 {
     font-family: "Poppins", Arial, sans-serif;
     color: var(--deep-navy);
     line-height: 1.5;
@@ -71,7 +69,9 @@ a {
     text-decoration: none;
 }
 
-button, a, summary {
+button,
+a,
+summary {
     -webkit-tap-highlight-color: transparent;
 }
 
@@ -84,7 +84,7 @@ button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
     outline: 3px solid var(--steel-blue);
-    outline-offset: 5px;
+    outline-offset: 4px;
 }
 
 img {
@@ -145,11 +145,12 @@ section {
     padding: 28px;
     box-shadow: var(--shadow);
     transition: transform .3s, box-shadow .3s;
+    min-width: 0;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 18px 40px rgba(24,59,86,.13);
+    box-shadow: 0 18px 40px rgba(24, 59, 86, .13);
 }
 
 .btn {
@@ -210,10 +211,7 @@ section {
     border-radius: 12px;
 }
 
-/* =========================================
-   2. NAVIGATION AND SCROLL PROGRESS
-========================================= */
-
+/* 2. NAVIGATION AND SCROLL PROGRESS */
 #progress-bar {
     position: fixed;
     top: 0;
@@ -228,7 +226,7 @@ nav {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(244,248,252,.95);
+    background: rgba(244, 248, 252, .95);
     backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--border);
 }
@@ -265,6 +263,7 @@ nav {
     font-size: .85rem;
     font-weight: 500;
     position: relative;
+    white-space: nowrap;
 }
 
 .nav-links a::after {
@@ -291,18 +290,12 @@ nav {
     font-size: 1.7rem;
 }
 
-/* =========================================
-   3. HERO AND ENGINEERING GRAPHICS
-========================================= */
-
+/* 3. HERO AND ENGINEERING GRAPHICS */
 .hero {
     min-height: 85vh;
     display: flex;
     align-items: center;
-    background:
-        radial-gradient(circle at 85% 25%,
-        rgba(213,164,156,.22), transparent 35%),
-        linear-gradient(135deg, #FFFFFF, #DFEDF8);
+    background: radial-gradient(circle at 85% 25%, rgba(213, 164, 156, .22), transparent 35%), linear-gradient(135deg, #FFFFFF, #DFEDF8);
     overflow: hidden;
 }
 
@@ -310,15 +303,9 @@ nav {
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background-image:
-        linear-gradient(rgba(86,140,184,.07) 1px,
-        transparent 1px),
-        linear-gradient(90deg,
-        rgba(86,140,184,.07) 1px,
-        transparent 1px);
+    background-image: linear-gradient(rgba(86, 140, 184, .07) 1px, transparent 1px), linear-gradient(90deg, rgba(86, 140, 184, .07) 1px, transparent 1px);
     background-size: 32px 32px;
-    mask-image: linear-gradient(to right,
-        transparent, black);
+    mask-image: linear-gradient(to right, transparent, black);
 }
 
 .hero-layout {
@@ -359,14 +346,14 @@ nav {
 }
 
 .portrait-frame {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 4/5;
     max-width: 380px;
     margin: auto;
     position: relative;
     border-radius: 48% 48% 20px 20px;
     border: 2px solid var(--rose-gold);
     padding: 12px;
-    background: rgba(255,255,255,.45);
+    background: rgba(255, 255, 255, .45);
 }
 
 .portrait-placeholder {
@@ -375,8 +362,7 @@ nav {
     place-content: center;
     text-align: center;
     border-radius: inherit;
-    background: linear-gradient(
-        150deg, var(--baby-blue), white);
+    background: linear-gradient(150deg, var(--baby-blue), white);
     padding: 30px;
 }
 
@@ -426,7 +412,9 @@ nav {
 }
 
 @keyframes rotate-gear {
-    to { transform: rotate(360deg); }
+    to {
+        transform: rotate(360deg);
+    }
 }
 
 .hero-wave {
@@ -437,13 +425,10 @@ nav {
     height: 65px;
 }
 
-/* =========================================
-   4. AT A GLANCE
-========================================= */
-
+/* 4. AT A GLANCE */
 .glance-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -476,10 +461,7 @@ nav {
     margin: 0;
 }
 
-/* =========================================
-   5. PROJECT GALLERY AND FILTERS
-========================================= */
-
+/* 5. ACADEMIC PROJECT GALLERY AND FILTERS */
 .filter-buttons {
     display: flex;
     justify-content: center;
@@ -511,26 +493,29 @@ nav {
 }
 
 .project-image {
-    aspect-ratio: 16 / 10;
-    background:
-        linear-gradient(rgba(86,140,184,.09) 1px,
-        transparent 1px),
-        linear-gradient(90deg,
-        rgba(86,140,184,.09) 1px,
-        transparent 1px),
-        var(--powder-blue);
+    position: relative;
+    aspect-ratio: 16/10;
+    background: linear-gradient(rgba(86, 140, 184, .09) 1px, transparent 1px), linear-gradient(90deg, rgba(86, 140, 184, .09) 1px, transparent 1px), var(--powder-blue);
     background-size: 20px 20px;
     display: grid;
     place-content: center;
     text-align: center;
     color: var(--steel-blue);
-    padding: 20px;
+    padding: 0;
+    overflow: hidden;
 }
 
 .project-image img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
 }
 
 .project-image .symbol {
@@ -547,6 +532,22 @@ nav {
 
 .project-content p {
     font-size: .9rem;
+}
+
+.project-content ul {
+    padding-left: 22px;
+    margin: 12px 0 20px;
+}
+
+.project-content li {
+    font-size: .9rem;
+    margin-bottom: 6px;
+}
+
+.project-content .small-text {
+    color: #416E92;
+    font-size: .8rem;
+    margin-bottom: 12px;
 }
 
 .project-status {
@@ -599,26 +600,7 @@ details[open] summary::after {
     margin: 15px 0 6px;
 }
 
-/* =========================================
-   6. ENGINEERING WORKSHOP
-========================================= */
-
-.workshop-card {
-    position: relative;
-    overflow: hidden;
-}
-
-.workshop-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: linear-gradient(
-        90deg, var(--steel-blue), var(--rose-gold));
-}
-
+/* 6. ENGINEERING WORKSHOP: CATEGORY CARDS */
 .workshop-note {
     text-align: center;
     font-family: "Playfair Display", serif;
@@ -628,707 +610,474 @@ details[open] summary::after {
     margin-bottom: 35px;
 }
 
-/* =========================================
-   7. PROFESSIONAL EXPERIENCE
-========================================= */
-
-.experience-card {
-    background: white;
-    padding: 35px;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow);
-    margin-bottom: 28px;
-    position: relative;
-    overflow: hidden;
+.workshop-gallery {
+    align-items: stretch;
 }
 
-.experience-card::before {
-    content: "";
-    width: 5px;
-    height: 100%;
-    background: linear-gradient(
-        var(--steel-blue), var(--rose-gold));
-    position: absolute;
-    left: 0;
-    top: 0;
-}
-
-.experience-header {
+.workshop-category {
     display: flex;
-    align-items: center;
-    gap: 22px;
-    margin-bottom: 22px;
-}
-
-.company-logo {
-    flex-shrink: 0;
-    width: 85px;
-    height: 85px;
-    border-radius: 18px;
-    background: var(--powder-blue);
-    display: grid;
-    place-content: center;
-    font-family: "Poppins", sans-serif;
-    font-weight: 700;
-    color: var(--deep-navy);
-    font-size: 1.1rem;
-    text-align: center;
-}
-
-.experience-header h3 {
-    font-size: 1.6rem;
-    margin-bottom: 4px;
-}
-
-.job-title {
-    font-weight: 600;
-    color: #416E92;
-}
-
-.job-date {
-    font-size: .85rem;
-    color: #526C80;
-}
-
-.experience-card ul {
-    padding-left: 22px;
-    margin: 15px 0 25px;
-}
-
-.experience-card li {
-    padding-left: 6px;
-    margin-bottom: 14px;
-}
-
-.highlight-stat {
-    padding: 25px;
-    border-radius: 16px;
-    background: linear-gradient(
-        135deg, var(--powder-blue), var(--soft-blush));
-    margin: 25px 0;
-}
-
-.highlight-stat strong {
-    font-family: "Playfair Display", serif;
-    display: block;
-    font-size: 2.8rem;
-    color: var(--deep-navy);
-}
-
-/* =========================================
-   8. INTERACTIVE CAREER TIMELINE
-========================================= */
-
-.timeline {
-    max-width: 850px;
-    margin: auto;
-    position: relative;
-    padding-left: 35px;
-}
-
-.timeline::before {
-    content: "";
-    position: absolute;
-    top: 10px;
-    bottom: 10px;
-    left: 10px;
-    width: 2px;
-    background: var(--steel-blue);
-}
-
-.timeline-item {
-    position: relative;
-    margin-bottom: 22px;
-    background: white;
-    border-radius: 16px;
-    border: 1px solid var(--border);
-    padding: 20px 25px;
-}
-
-.timeline-item::before {
-    content: "";
-    position: absolute;
-    left: -33px;
-    top: 28px;
-    width: 14px;
-    height: 14px;
-    background: var(--rose-gold);
-    border: 3px solid white;
-    border-radius: 50%;
-    box-shadow: 0 0 0 2px var(--steel-blue);
-}
-
-.timeline-item details {
-    border: 0;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
     padding: 0;
-    margin: 0;
-}
-
-.timeline-date {
-    display: block;
-    color: #416E92;
-    font-size: .8rem;
-    margin-bottom: 5px;
-}
-
-/* =========================================
-   9. EDUCATION
-========================================= */
-
-.education-card {
-    max-width: 900px;
-    margin: auto;
-    background: white;
+    text-align: left;
+    color: var(--body-text);
+    background: var(--white);
+    border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 40px;
     box-shadow: var(--shadow);
-    border: 1px solid var(--border);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
 }
 
-.education-stats {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    margin: 25px 0;
+.workshop-category:hover {
+    transform: translateY(-7px);
+    border-color: var(--rose-gold);
+    box-shadow: 0 20px 45px rgba(24, 59, 86, .15);
 }
 
-.education-stat {
-    background: var(--powder-blue);
-    padding: 22px;
-    border-radius: 15px;
-}
-
-.education-stat strong {
+.workshop-image {
     display: block;
-    font-family: "Playfair Display", serif;
-    font-size: 1.8rem;
-    color: var(--deep-navy);
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/10;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--baby-blue), var(--soft-blush));
+    border-bottom: 1px solid var(--border);
 }
 
-/* =========================================
-   10. SKILLS AND TECHNICAL DEVELOPMENT
-========================================= */
-
-.skill-group {
-    margin-bottom: 20px;
-}
-
-.skill-group h3 {
-    font-size: 1.1rem;
-}
-
-.learning-card h3 {
-    font-size: 1.1rem;
-}
-
-.learning-card p {
-    font-size: .9rem;
-}
-
-.learning-card .card-icon {
-    background: linear-gradient(
-        135deg, var(--powder-blue), var(--soft-blush));
-}
-
-/* =========================================
-   11. INTERACTIVE PROBLEM-SOLVING DIAGRAM
-========================================= */
-
-.process-steps {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 12px;
-    margin-bottom: 25px;
-}
-
-.process-btn {
-    background: white;
-    border: 1px solid var(--border);
-    padding: 20px 10px;
-    border-radius: 16px;
-    color: var(--deep-navy);
-    transition: .25s;
-}
-
-.process-btn span {
-    display: block;
-    font-size: 1.8rem;
-    margin-bottom: 8px;
-}
-
-.process-btn.active {
-    background: var(--deep-navy);
-    color: white;
-}
-
-.process-display {
-    background: white;
-    padding: 30px;
-    border-radius: var(--radius);
-    text-align: center;
-    border: 1px solid var(--border);
-    min-height: 150px;
-}
-
-/* =========================================
-   12. ABOUT ME
-========================================= */
-
-.about-layout {
-    display: grid;
-    grid-template-columns: .8fr 1.2fr;
-    gap: 55px;
-    align-items: center;
-}
-
-.about-photo {
-    background: linear-gradient(
-        135deg, var(--baby-blue), var(--soft-blush));
-    aspect-ratio: 4 / 5;
-    border: 8px solid white;
-    border-radius: 20px;
-    box-shadow: var(--shadow);
-    display: grid;
-    place-content: center;
-    text-align: center;
-    padding: 30px;
-    transform: rotate(-2deg);
-}
-
-.about-photo img {
+.workshop-image img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transition: transform .6s ease;
 }
 
-/* =========================================
-   13. PERSONAL INTEREST FLIP CARDS
-========================================= */
-
-.personal-section {
-    background:
-        radial-gradient(circle at 0% 20%,
-        var(--soft-blush), transparent 40%),
-        linear-gradient(135deg, white, var(--powder-blue));
+.workshop-category:hover .workshop-image img {
+    transform: scale(1.06);
 }
 
-.flip-card {
-    perspective: 1000px;
-    min-height: 245px;
-    background: none;
-    border: 0;
-    color: var(--body-text);
-    width: 100%;
-}
-
-.flip-inner {
-    position: relative;
-    width: 100%;
-    height: 245px;
-    transition: transform .65s;
-    transform-style: preserve-3d;
-}
-
-.flip-card.flipped .flip-inner {
-    transform: rotateY(180deg);
-}
-
-.flip-front,
-.flip-back {
+.image-fallback {
     position: absolute;
     inset: 0;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    padding: 25px;
-    border-radius: var(--radius);
-    border: 1px solid var(--rose-gold);
-    backface-visibility: hidden;
-    box-shadow: var(--shadow);
-    overflow: auto;
-}
-
-.flip-front {
-    background: white;
-}
-
-.flip-back {
-    background: var(--soft-blush);
-    transform: rotateY(180deg);
-}
-
-.hobby-icon {
+    justify-content: center;
+    padding: 18px;
+    gap: 8px;
     font-size: 3rem;
-    margin-bottom: 15px;
+    line-height: 1.2;
+    color: #416E92;
+    text-align: center;
+    background-image: linear-gradient(rgba(86, 140, 184, .08) 1px, transparent 1px), linear-gradient(90deg, rgba(86, 140, 184, .08) 1px, transparent 1px);
+    background-size: 24px 24px;
 }
 
-.flip-front h3 {
-    font-size: 1.1rem;
+.image-fallback small {
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: .8rem;
+    font-weight: 500;
 }
 
-.flip-back p {
-    font-size: .9rem;
-}
-
-/* =========================================
-   14. TWO TRUTHS AND A LIE
-========================================= */
-
-.quiz-container {
-    max-width: 1050px;
-    margin: auto;
-}
-
-.quiz-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.quiz-card {
-    text-align: left;
-    background: white;
-    border: 2px solid transparent;
-    border-radius: var(--radius);
-    padding: 25px;
-    color: var(--body-text);
-    box-shadow: var(--shadow);
-    transition: .25s;
+.workshop-content {
     display: flex;
     flex-direction: column;
+    flex: 1;
+    width: 100%;
+    padding: 26px;
 }
 
-.quiz-card:hover:not(:disabled) {
-    transform: translateY(-6px);
-    border-color: var(--baby-blue);
+.workshop-content .eyebrow {
+    font-size: .65rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
 }
 
-.quiz-card.selected {
-    border-color: var(--steel-blue);
-    background: #F0F7FF;
+.workshop-title {
+    display: block;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--deep-navy);
+    margin-bottom: 12px;
 }
 
-.quiz-card.truth {
-    background: #E4F2EB;
-    border-color: #83B29A;
-}
-
-.quiz-card.lie {
-    background: #F9E4E5;
-    border-color: #C78C91;
-}
-
-.quiz-card:disabled {
-    cursor: default;
-}
-
-.quiz-number {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background: var(--powder-blue);
-    display: grid;
-    place-content: center;
-    font-family: "Playfair Display", serif;
-    font-size: 1.3rem;
+.workshop-description {
+    display: block;
+    font-size: .9rem;
+    line-height: 1.7;
     margin-bottom: 20px;
 }
 
-.quiz-card h3 {
-    font-size: 1.1rem;
-}
-
-.quiz-card p {
-    font-size: .9rem;
-}
-
-.quiz-label {
-    font-size: .8rem;
+.workshop-link {
+    display: block;
+    color: var(--deep-navy);
     font-weight: 600;
+    font-size: .9rem;
     margin-top: auto;
-    padding-top: 12px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    transition: color .25s;
 }
 
-.quiz-actions {
-    text-align: center;
-    margin-top: 30px;
+.workshop-category:hover .workshop-link {
+    color: var(--steel-blue);
 }
 
-.quiz-answer {
-    background: white;
-    padding: 35px;
-    border-radius: var(--radius);
-    margin-top: 25px;
-    border: 1px solid var(--rose-gold);
-    box-shadow: var(--shadow);
-    text-align: center;
-}
-
-.quiz-answer h3 {
-    font-family: "Playfair Display", serif;
-    font-size: 2rem;
-}
-
-.quiz-invitation {
-    text-align: center;
-    margin-top: 35px;
-}
-
-.confetti {
+/* 6B. WORKSHOP POP-UP: all styles confined to workshop */
+.workshop-modal {
     position: fixed;
-    top: -20px;
-    width: 10px;
-    height: 15px;
-    pointer-events: none;
-    z-index: 2000;
-    animation: confetti-fall 2.7s ease-in forwards;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    width: min(1150px, 94vw);
+    max-width: 94vw;
+    max-height: 88vh;
+    max-height: 88dvh;
+    background: var(--ice-white);
+    color: var(--body-text);
+    border: 1px solid var(--rose-gold);
+    border-radius: 25px;
+    box-shadow: 0 30px 90px rgba(24, 59, 86, .3);
+    overflow: hidden;
 }
 
-@keyframes confetti-fall {
-    to {
-        transform: translateY(110vh) rotate(720deg);
-        opacity: 0;
-    }
+.workshop-modal:not([open]) {
+    display: none;
 }
 
-/* =========================================
-   15. ENGINEERING NOTEBOOK
-========================================= */
-
-.notebook-card {
-    border-top: 4px solid var(--rose-gold);
-}
-
-.notebook-card h3 {
-    font-family: "Playfair Display", serif;
-    font-size: 1.4rem;
-}
-
-/* =========================================
-   16. CONTACT AND FOOTER
-========================================= */
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-}
-
-.contact-card {
-    text-align: center;
-}
-
-.contact-card .card-icon {
-    margin: 0 auto 15px;
-}
-
-footer {
-    background: var(--deep-navy);
-    color: var(--baby-blue);
-    padding: 50px 7%;
-    text-align: center;
-}
-
-footer h2 {
-    color: white;
-}
-
-footer a {
-    color: white;
-}
-
-.footer-links {
+.workshop-modal[open] {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+    animation: workshop-appear .35s ease;
+}
+
+.workshop-modal::backdrop {
+    background: rgba(24, 59, 86, .55);
+    backdrop-filter: blur(6px);
+}
+
+/* =========================================
+   PROFESSIONAL EXPERIENCE REDESIGN
+========================================= */
+
+#experience {
+    background: var(--ice-white);
+}
+
+.experience-card {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    padding: 35px 40px;
+    margin-bottom: 35px;
+
+    box-shadow: 0 8px 25px rgba(24, 59, 86, 0.08);
+    overflow: hidden;
+
+    transition: box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    box-shadow: 0 12px 35px rgba(24, 59, 86, 0.13);
+}
+
+/* Decorative accent along the left edge */
+
+.experience-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 6px;
+
+    background: linear-gradient(
+        to bottom,
+        var(--steel-blue),
+        var(--baby-blue),
+        var(--rose-gold)
+    );
+}
+
+/* Company name, logo and job information */
+
+.experience-header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.company-logo {
+    display: flex;
+    align-items: center;
     justify-content: center;
-    gap: 22px;
+
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+
+    background: var(--powder-blue);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    color: var(--deep-navy);
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.company-logo img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+}
+
+.experience-header h3 {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+}
+
+.job-title {
+    color: var(--deep-navy);
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.job-date {
+    color: var(--steel-blue);
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Company and role descriptions */
+
+.experience-card p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.experience-card .tag {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* Expandable responsibilities section */
+
+.experience-card details {
+    background: var(--ice-white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    margin-top: 25px;
+    padding: 0;
+}
+
+.experience-card summary {
+    padding: 16px 20px;
+    border-radius: 12px;
+    transition: background 0.25s ease;
+}
+
+.experience-card summary:hover {
+    background: var(--powder-blue);
+}
+
+.experience-card details[open] summary {
+    background: var(--powder-blue);
+    border-bottom: 1px solid var(--border);
+    border-radius: 12px 12px 0 0;
+}
+
+.experience-card .details-content {
+    padding: 20px 25px;
+}
+
+.experience-card ul {
+    padding-left: 22px;
+}
+
+.experience-card li {
+    margin-bottom: 14px;
+    padding-left: 5px;
+}
+
+/* USG accomplishment highlight */
+
+.highlight-stat {
+    background: linear-gradient(
+        135deg,
+        var(--powder-blue),
+        var(--soft-blush)
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px;
     margin: 25px 0;
 }
 
-#back-top {
-    position: fixed;
-    right: 22px;
-    bottom: 22px;
-    z-index: 900;
-    width: 45px;
-    height: 45px;
+.highlight-stat strong {
+    display: block;
+    color: var(--deep-navy);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+/* =========================================
+   ENGINEERING JOURNEY TIMELINE REDESIGN
+========================================= */
+
+#journey {
+    background: linear-gradient(
+        135deg,
+        var(--powder-blue),
+        var(--ice-white)
+    );
+}
+
+.timeline {
+    position: relative;
+    max-width: 950px;
+    margin: 40px auto 0;
+    padding-left: 50px;
+}
+
+/* Vertical timeline connector */
+
+.timeline::before {
+    content: "";
+    position: absolute;
+
+    top: 25px;
+    bottom: 25px;
+    left: 15px;
+
+    width: 3px;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        to bottom,
+        var(--steel-blue),
+        var(--baby-blue),
+        var(--rose-gold)
+    );
+}
+
+/* Individual milestone cards */
+
+.timeline-item {
+    position: relative;
+
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    padding: 25px 30px;
+    margin-bottom: 25px;
+
+    box-shadow: 0 6px 20px rgba(24, 59, 86, 0.07);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.timeline-item:hover {
+    transform: translateX(4px);
+    box-shadow: 0 10px 25px rgba(24, 59, 86, 0.12);
+}
+
+/* Circular timeline markers */
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+
+    top: 28px;
+    left: -44px;
+
+    width: 20px;
+    height: 20px;
+
+    background: var(--rose-gold);
+    border: 4px solid var(--white);
     border-radius: 50%;
+
+    box-shadow: 0 0 0 2px var(--steel-blue);
+}
+
+/* Date labels */
+
+.timeline-date {
+    display: inline-block;
+
+    background: var(--powder-blue);
+    color: var(--deep-navy);
+
+    padding: 5px 14px;
+    border-radius: 20px;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+/* Milestone title and expandable content */
+
+.timeline-item details {
     border: none;
-    background: var(--deep-navy);
-    color: white;
-    box-shadow: var(--shadow);
-    opacity: 0;
-    pointer-events: none;
-    transition: .3s;
+    padding: 0;
+    margin: 0;
 }
 
-#back-top.visible {
-    opacity: 1;
-    pointer-events: auto;
+.timeline-item summary {
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--deep-navy);
 }
 
-.hidden-gear {
-    border: none;
-    background: none;
-    color: var(--baby-blue);
-    font-size: 1.7rem;
-    transition: transform .5s;
+.timeline-item .details-content {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
 }
 
-.hidden-gear:hover {
-    transform: rotate(90deg);
+.timeline-item .details-content p {
+    margin-bottom: 0;
+    line-height: 1.8;
 }
 
-#easter-message {
-    max-width: 450px;
-    margin: 15px auto;
-    background: rgba(255,255,255,.1);
-    padding: 20px;
-    border-radius: 12px;
+/* Highlight the current career milestone */
+
+.timeline-item:has(details[open]) {
+    border-color: var(--steel-blue);
 }
 
-/* =========================================
-   17. SCROLL ANIMATIONS
-========================================= */
-
-.js-enabled .reveal {
-    opacity: 0;
-    transform: translateY(25px);
-    transition: opacity .65s, transform .65s;
+.timeline-item:has(details[open])::before {
+    background: var(--steel-blue);
 }
 
-.js-enabled .reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
+/* Final milestone */
 
-/* =========================================
-   18. MOBILE RESPONSIVENESS
-========================================= */
-
-@media (max-width: 1000px) {
-    .grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .glance-grid,
-    .contact-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero-layout {
-        gap: 30px;
-    }
-
-    .nav-links {
-        gap: 14px;
-    }
-}
-
-@media (max-width: 760px) {
-    section {
-        padding: 65px 6%;
-    }
-
-    .hero-layout,
-    .about-layout,
-    .quiz-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .hero {
-        min-height: auto;
-    }
-
-    .hero h1 {
-        font-size: 3.5rem;
-    }
-
-    .portrait-frame {
-        max-width: 260px;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        padding: 25px;
-        background: var(--ice-white);
-        flex-direction: column;
-        box-shadow: var(--shadow);
-    }
-
-    .nav-links.open {
-        display: flex;
-    }
-
-    .process-steps {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .experience-header {
-        align-items: flex-start;
-    }
-
-    .company-logo {
-        width: 60px;
-        height: 60px;
-        font-size: .8rem;
-    }
-
-    .experience-card {
-        padding: 25px;
-    }
-
-    .experience-header h3 {
-        font-size: 1.2rem;
-    }
-}
-
-@media (max-width: 480px) {
-    .grid {
-        grid-template-columns: 1fr;
-    }
-
-    .education-stats {
-        grid-template-columns: 1fr;
-    }
-
-    .glance-card,
-    .contact-card {
-        padding: 18px;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-    }
-
-    .hero h1 {
-        font-size: 3rem;
-    }
-
-    .education-card {
-        padding: 25px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-        scroll-behavior: auto !important;
-    }
-
-    .js-enabled .reveal {
-        opacity: 1;
-        transform: none;
-    }
+.timeline-item:last-child {
+    background: linear-gradient(
+        135deg,
+        var(--white),
+        var(--soft-blush)
+    );
 }

@@ -4,20 +4,19 @@
 <head>
     <meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Jordyn Bracey | Engineering Portfolio</title>
 
     <meta name="description"
-          content="Jordyn Bracey, Mechanical Engineering graduate and Project Manager. Explore my engineering projects, manufacturing experience, technical interests, and professional journey.">
+        content="Jordyn Bracey, Mechanical Engineering graduate and Project Manager. Explore my engineering projects, manufacturing experience, technical interests, and professional journey.">
 
     <!-- GOOGLE FONTS -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
-          rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
 
     <!-- CONNECT CSS FILE -->
     <link rel="stylesheet" href="style.css">
@@ -28,255 +27,460 @@
 
     <div id="progress-bar"></div>
 
-<!-- Reusable engineering gear illustration -->
+    <!-- Reusable engineering gear illustration -->
 
-<svg xmlns="http://www.w3.org/2000/svg"
-     style="position:absolute;width:0;height:0"
-     aria-hidden="true">
-    <defs>
-        <g id="gear-drawing"
-           fill="none"
-           stroke="currentColor"
-           stroke-width="1.5">
-            <circle cx="100" cy="100" r="65"/>
-            <circle cx="100" cy="100" r="49"/>
-            <circle cx="100" cy="100" r="20"/>
-            <circle cx="100" cy="100" r="8"/>
-            <path d="M100 35V165 M35 100H165
+    <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+        <defs>
+            <g id="gear-drawing" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="100" cy="100" r="65" />
+                <circle cx="100" cy="100" r="49" />
+                <circle cx="100" cy="100" r="20" />
+                <circle cx="100" cy="100" r="8" />
+                <path d="M100 35V165 M35 100H165
                      M54 54L146 146
-                     M54 146L146 54"/>
-            <g id="gear-tooth">
-                <rect x="91" y="20"
-                      width="18" height="15" rx="2"/>
+                     M54 146L146 54" />
+                <g id="gear-tooth">
+                    <rect x="91" y="20" width="18" height="15" rx="2" />
+                </g>
+                <use href="#gear-tooth" transform="rotate(30 100 100)" />
+                <use href="#gear-tooth" transform="rotate(60 100 100)" />
+                <use href="#gear-tooth" transform="rotate(90 100 100)" />
+                <use href="#gear-tooth" transform="rotate(120 100 100)" />
+                <use href="#gear-tooth" transform="rotate(150 100 100)" />
+                <use href="#gear-tooth" transform="rotate(180 100 100)" />
+                <use href="#gear-tooth" transform="rotate(210 100 100)" />
+                <use href="#gear-tooth" transform="rotate(240 100 100)" />
+                <use href="#gear-tooth" transform="rotate(270 100 100)" />
+                <use href="#gear-tooth" transform="rotate(300 100 100)" />
+                <use href="#gear-tooth" transform="rotate(330 100 100)" />
             </g>
-            <use href="#gear-tooth"
-                 transform="rotate(30 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(60 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(90 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(120 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(150 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(180 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(210 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(240 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(270 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(300 100 100)"/>
-            <use href="#gear-tooth"
-                 transform="rotate(330 100 100)"/>
-        </g>
-    </defs>
-</svg>
+        </defs>
+    </svg>
 
-<!-- ======================================
+    <!-- ======================================
      NAVIGATION
 ======================================= -->
 
-<nav aria-label="Main navigation">
-    <div class="nav-inner">
+    <nav aria-label="Main navigation">
+        <div class="nav-inner">
 
-        <a href="#home" class="logo">
-            JB<span>.</span>
-        </a>
+            <a href="#home" class="logo">
+                JB<span>.</span>
+            </a>
 
-        <button class="menu-toggle"
-                aria-label="Open navigation"
-                aria-expanded="false"
-                aria-controls="nav-links">
-            ☰
-        </button>
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+                ☰
+            </button>
 
-        <ul class="nav-links" id="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#learning">Learning</a></li>
-            <li><a href="#about">About Me</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#workshop">Workshop</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#learning">Learning</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-    </div>
-</nav>
+        </div>
+    </nav>
 
-<!-- ======================================
+    <!-- ======================================
      EDIT HERE: HOMEPAGE
 ======================================= -->
 
-<section id="home" class="hero">
+    <section id="home" class="hero">
 
-    <div class="blueprint-grid"></div>
+        <div class="blueprint-grid"></div>
 
-    <svg class="gear gear-one"
-         viewBox="0 0 200 200"
-         aria-hidden="true">
-        <use href="#gear-drawing"/>
-    </svg>
+        <svg class="gear gear-one" viewBox="0 0 200 200" aria-hidden="true">
+            <use href="#gear-drawing" />
+        </svg>
 
-    <svg class="gear gear-two"
-         viewBox="0 0 200 200"
-         aria-hidden="true">
-        <use href="#gear-drawing"/>
-    </svg>
+        <svg class="gear gear-two" viewBox="0 0 200 200" aria-hidden="true">
+            <use href="#gear-drawing" />
+        </svg>
 
-    <div class="container hero-layout">
+        <div class="container hero-layout">
 
-        <div>
+            <div>
 
-            <span class="eyebrow">
-                Engineering · Manufacturing · Creativity
-            </span>
+                <span class="eyebrow">
+                    Engineering · Manufacturing · Creativity
+                </span>
 
-            <h1>
-                Hi, I'm<br>
-                <em>Jordyn Bracey.</em>
-            </h1>
+                <h1>
+                    Hi, I'm<br>
+                    <em>Jordyn Bracey.</em>
+                </h1>
 
-            <div class="hero-subtitle">
-                Project Manager &amp;
-                Mechanical Engineering Graduate
-            </div>
+                <div class="hero-subtitle">
+                    Project Manager &amp;
+                    Mechanical Engineering Graduate
+                </div>
 
-            <div class="hero-description">
+                <div class="hero-description">
 
-                <p>
-                    I've always enjoyed understanding
-                    how things work, solving problems,
-                    and finding ways to make things better.
-                </p>
+                    <p>
+                        I've always enjoyed understanding
+                        how things work, solving problems,
+                        and finding ways to make things better.
+                    </p>
 
-                <p>
-                    I'm a mechanical engineering graduate
-                    from Prairie View A&amp;M University
-                    and currently work as a Project Manager
-                    at Spike Electric.
-                </p>
+                    <p>
+                        I'm a mechanical engineering graduate
+                        from Prairie View A&amp;M University
+                        and currently work as a Project Manager
+                        at Spike Electric.
+                    </p>
 
-                <p>
-                    My interests include manufacturing
-                    engineering, mechanical design,
-                    industrial engineering, robotics,
-                    automation, and space technology.
-                    This portfolio is a collection of my
-                    experiences, projects, and everything
-                    I'm learning along the way.
-                </p>
+                    <p>
+                        My interests include manufacturing
+                        engineering, mechanical design,
+                        industrial engineering, robotics,
+                        automation, and space technology.
+                        This portfolio is a collection of my
+                        experiences, projects, and everything
+                        I'm learning along the way.
+                    </p>
 
-            </div>
+                </div>
 
-            <div class="hero-buttons">
+                <div class="hero-buttons">
 
-                <a href="#projects" class="btn">
-                    Explore My Projects →
-                </a>
+                    <a href="#projects" class="btn">
+                        Explore My Projects →
+                    </a>
 
-                <a href="#experience"
-                   class="btn btn-outline">
-                    My Experience
-                </a>
+                    <a href="#experience" class="btn btn-outline">
+                        My Experience
+                    </a>
 
-            </div>
-
-        </div>
-
-        <div>
-
-            <div class="portrait-frame">
-
-                <!-- EDIT HERE:
-                     Replace the portrait-placeholder
-                     div with:
-                     <img src="assets/profile.jpg"
-                          alt="Jordyn Bracey">
-                -->
-
-                <div class="portrait-placeholder">
-                    <img src="assets/professional_headshot.png">
                 </div>
 
             </div>
 
-            <div class="portrait-note">
-                Curious. Solution-driven.
-                Always learning.
+            <div>
+
+                <div class="portrait-frame">
+
+
+                     <img src="assets/cartoon_headshot.png" alt="Jordyn Bracey">
+
+                </div>
+
+                <div class="portrait-note">
+                    Curious. Solution-driven.
+                    Always learning.
+                </div>
+
             </div>
 
         </div>
 
-    </div>
+        <svg class="hero-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,65 C350,130 900,-30 1440,65
+                 L1440,100 L0,100 Z" fill="#F4F8FC" />
+        </svg>
 
-    <svg class="hero-wave"
-         viewBox="0 0 1440 100"
-         preserveAspectRatio="none"
-         aria-hidden="true">
-        <path d="M0,65 C350,130 900,-30 1440,65
-                 L1440,100 L0,100 Z"
-              fill="#F4F8FC"/>
-    </svg>
+    </section>
 
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      AT A GLANCE
 ======================================= -->
 
-<section id="overview">
+    <section id="overview">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading reveal">
-            <span class="eyebrow">A quick introduction</span>
-            <h2>At a Glance</h2>
+            <div class="section-heading reveal">
+                <span class="eyebrow">A quick introduction</span>
+                <h2>At a Glance</h2>
+            </div>
+
+            <div class="glance-grid">
+
+                <article class="card glance-card reveal">
+                    <div class="card-icon">🎓</div>
+                    <h3>Mechanical Engineering</h3>
+                    <p>Prairie View A&amp;M University</p>
+                    <p>December 2025</p>
+                </article>
+
+                <article class="card glance-card reveal">
+                    <div class="card-icon">📋</div>
+                    <h3>Project Manager I</h3>
+                    <p>Spike Electric</p>
+                    <p>Electrical Equipment Manufacturing</p>
+                </article>
+
+                <article class="card glance-card reveal">
+                    <div class="card-icon">⚙</div>
+                    <h3>Industrial Experience</h3>
+                    <p>
+                        Manufacturing, capital projects,
+                        maintenance and project execution.
+                    </p>
+                </article>
+
+                <article class="card glance-card reveal">
+                    <div class="card-icon">✦</div>
+                    <h3>Engineering Interests</h3>
+                    <p>
+                        Manufacturing design, robotics,
+                        automation and aerospace.
+                    </p>
+                </article>
+
+            </div>
+
         </div>
 
-        <div class="glance-grid">
+    </section>
 
-            <article class="card glance-card reveal">
-                <div class="card-icon">🎓</div>
-                <h3>Mechanical Engineering</h3>
-                <p>Prairie View A&amp;M University</p>
-                <p>December 2025</p>
-            </article>
-
-            <article class="card glance-card reveal">
-                <div class="card-icon">📋</div>
-                <h3>Project Manager I</h3>
-                <p>Spike Electric</p>
-                <p>Electrical Equipment Manufacturing</p>
-            </article>
-
-            <article class="card glance-card reveal">
-                <div class="card-icon">⚙</div>
-                <h3>Industrial Experience</h3>
-                <p>
-                    Manufacturing, capital projects,
-                    maintenance and project execution.
-                </p>
-            </article>
-
-            <article class="card glance-card reveal">
-                <div class="card-icon">✦</div>
-                <h3>Engineering Interests</h3>
-                <p>
-                    Manufacturing design, robotics,
-                    automation and aerospace.
-                </p>
-            </article>
-
+    <!-- ======================================
+     EDIT HERE: ENGINEERING WORKSHOP
+     Personal projects only. Academic projects follow below.
+======================================= -->
+    <section id="workshop" class="blue-section">
+        <div class="container">
+            <div class="section-heading reveal">
+                <span class="eyebrow">My Creative Engineering Space</span>
+                <h2>The Engineering Workshop</h2>
+                <p>Outside of work, I enjoy exploring different engineering tools, experimenting with new technologies,
+                    and building things simply because I want to understand how they work.</p>
+                <p>This workshop is a collection of my personal engineering projects, experiments, designs, and
+                    everything I'm learning along the way.</p>
+            </div>
+            <p class="workshop-note">Things I'm building, breaking, fixing, and learning from.</p>
+            <div class="grid workshop-gallery">
+                <button type="button" class="workshop-category reveal" data-workshop="mechanical-workshop"
+                    aria-haspopup="dialog">
+                    <span class="workshop-image">
+                        <span class="image-fallback" aria-hidden="true">⚙<small>Mechanical Design &amp;
+                                CAD</small></span>
+                        <img src="assets/workshop/mechanical.jpg" alt="Mechanical Design &amp; CAD illustration"
+                            loading="lazy">
+                    </span>
+                    <span class="workshop-content">
+                        <span class="eyebrow">Design &amp; Create</span>
+                        <span class="workshop-title">Mechanical Design &amp; CAD</span>
+                        <span class="workshop-description">Exploring mechanical systems, mechanisms, CAD modeling, and
+                            hands-on prototyping.</span>
+                        <span class="workshop-link">Explore Projects →</span>
+                    </span>
+                </button>
+                <button type="button" class="workshop-category reveal" data-workshop="programming-workshop"
+                    aria-haspopup="dialog">
+                    <span class="workshop-image">
+                        <span class="image-fallback" aria-hidden="true">&lt;/&gt;<small>Programming &amp; Engineering
+                                Tools</small></span>
+                        <img src="assets/workshop/programming.jpg"
+                            alt="Programming &amp; Engineering Tools illustration" loading="lazy">
+                    </span>
+                    <span class="workshop-content">
+                        <span class="eyebrow">Code &amp; Solve</span>
+                        <span class="workshop-title">Programming &amp; Engineering Tools</span>
+                        <span class="workshop-description">Exploring how software can support engineering, simplify
+                            processes, and solve practical problems.</span>
+                        <span class="workshop-link">Explore Projects →</span>
+                    </span>
+                </button>
+                <button type="button" class="workshop-category reveal" data-workshop="electronics-workshop"
+                    aria-haspopup="dialog">
+                    <span class="workshop-image">
+                        <span class="image-fallback" aria-hidden="true">⚡<small>Electronics &amp;
+                                Mechatronics</small></span>
+                        <img src="assets/workshop/electronics.jpg" alt="Electronics &amp; Mechatronics illustration"
+                            loading="lazy">
+                    </span>
+                    <span class="workshop-content">
+                        <span class="eyebrow">Build &amp; Experiment</span>
+                        <span class="workshop-title">Electronics &amp; Mechatronics</span>
+                        <span class="workshop-description">Combining mechanical design, electronics, sensors, motors,
+                            and programming through creative hands-on projects.</span>
+                        <span class="workshop-link">Explore Projects →</span>
+                    </span>
+                </button>
+                <button type="button" class="workshop-category reveal" data-workshop="manufacturing-workshop"
+                    aria-haspopup="dialog">
+                    <span class="workshop-image">
+                        <span class="image-fallback" aria-hidden="true">▥<small>Manufacturing &amp; Industrial
+                                Engineering</small></span>
+                        <img src="assets/workshop/manufacturing.jpg"
+                            alt="Manufacturing &amp; Industrial Engineering illustration" loading="lazy">
+                    </span>
+                    <span class="workshop-content">
+                        <span class="eyebrow">Analyze &amp; Improve</span>
+                        <span class="workshop-title">Manufacturing &amp; Industrial Engineering</span>
+                        <span class="workshop-description">Exploring manufacturing systems, facility layouts, material
+                            flow, production efficiency, and continuous improvement.</span>
+                        <span class="workshop-link">Explore Projects →</span>
+                    </span>
+                </button>
+                <button type="button" class="workshop-category reveal" data-workshop="robotics-workshop"
+                    aria-haspopup="dialog">
+                    <span class="workshop-image">
+                        <span class="image-fallback" aria-hidden="true">⚙<small>Robotics &amp; Industrial
+                                Automation</small></span>
+                        <img src="assets/workshop/robotics.jpg" alt="Robotics &amp; Industrial Automation illustration"
+                            loading="lazy">
+                    </span>
+                    <span class="workshop-content">
+                        <span class="eyebrow">Control &amp; Automate</span>
+                        <span class="workshop-title">Robotics &amp; Industrial Automation</span>
+                        <span class="workshop-description">Exploring robotic systems, industrial controls, automated
+                            equipment, and the technologies that support modern manufacturing.</span>
+                        <span class="workshop-link">Explore Projects →</span>
+                    </span>
+                </button>
+                <button type="button" class="workshop-category reveal" data-workshop="aerospace-workshop"
+                    aria-haspopup="dialog">
+                    <span class="workshop-image">
+                        <span class="image-fallback" aria-hidden="true">✦<small>Aerospace &amp; Space
+                                Technology</small></span>
+                        <img src="assets/workshop/aerospace.jpg" alt="Aerospace &amp; Space Technology illustration"
+                            loading="lazy">
+                    </span>
+                    <span class="workshop-content">
+                        <span class="eyebrow">Discover &amp; Explore</span>
+                        <span class="workshop-title">Aerospace &amp; Space Technology</span>
+                        <span class="workshop-description">Exploring spacecraft mechanisms, mechanical systems, and the
+                            engineering challenges behind space exploration.</span>
+                        <span class="workshop-link">Explore Projects →</span>
+                    </span>
+                </button>
+            </div>
         </div>
+    </section>
 
+    <!-- Reusable workshop pop-up. Leave this in place. -->
+    <dialog id="workshop-modal" class="workshop-modal" aria-labelledby="workshop-modal-title">
+        <div class="workshop-modal-header">
+            <div>
+                <span class="eyebrow">Inside the Engineering Workshop</span>
+                <h2 id="workshop-modal-title">Personal Engineering Projects</h2>
+            </div>
+            <button type="button" id="close-workshop" class="modal-close" aria-label="Close project gallery">×</button>
+        </div>
+        <div id="workshop-modal-content" class="workshop-modal-content"></div>
+        <div class="workshop-modal-footer">
+            <p>Curious. Solution-driven. Always learning.</p>
+        </div>
+    </dialog>
+
+    <!-- EDIT HERE: PERSONAL PROJECTS. Add project-card articles inside the grid
+     for the relevant template. The empty message disappears automatically. -->
+    <template id="mechanical-workshop" data-title="Mechanical Design &amp; CAD">
+        <p class="modal-intro">A collection of mechanical designs, CAD models, prototypes, and creative engineering
+            experiments.</p>
+        <div class="workshop-empty">
+            <span class="empty-icon" aria-hidden="true">⚙</span>
+            <h3>Something is in the works!</h3>
+            <p>I’m continuing to develop my mechanical design skills. Future projects will be documented here.</p>
+        </div>
+        <div class="grid personal-project-grid">
+            <!-- ADD MECHANICAL PROJECT CARDS HERE -->
+        </div>
+    </template>
+
+    <template id="programming-workshop" data-title="Programming &amp; Engineering Tools">
+        <p class="modal-intro">Independent programming projects exploring how software can support engineering,
+            manufacturing, and project management.</p>
+        <div class="workshop-empty">
+            <span class="empty-icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3>More projects coming soon!</h3>
+            <p>I’m currently developing my programming skills and exploring practical engineering applications.</p>
+        </div>
+        <div class="grid personal-project-grid">
+            <!-- ADD PROGRAMMING PROJECT CARDS HERE -->
+        </div>
+    </template>
+
+    <template id="electronics-workshop" data-title="Electronics &amp; Mechatronics">
+        <p class="modal-intro">Personal projects combining mechanical design, electronics, programming, sensors, and
+            creative problem-solving.</p>
+        <div class="workshop-empty">
+            <span class="empty-icon" aria-hidden="true">⚡</span>
+            <h3>Currently experimenting!</h3>
+            <p>Future electronics and mechatronics projects will be shared here as they develop.</p>
+        </div>
+        <div class="grid personal-project-grid">
+            <!-- ADD ELECTRONICS PROJECT CARDS HERE -->
+        </div>
+    </template>
+
+    <template id="manufacturing-workshop" data-title="Manufacturing &amp; Industrial Engineering">
+        <p class="modal-intro">Independent engineering studies and projects exploring manufacturing systems, production
+            efficiency, facility design, and process improvement.</p>
+        <div class="workshop-empty">
+            <span class="empty-icon" aria-hidden="true">▥</span>
+            <h3>Exploring manufacturing systems</h3>
+            <p>Future independent manufacturing case studies and design projects will be documented here.</p>
+        </div>
+        <div class="grid personal-project-grid">
+            <!-- ADD MANUFACTURING PROJECT CARDS HERE -->
+        </div>
+    </template>
+
+    <template id="robotics-workshop" data-title="Robotics &amp; Industrial Automation">
+        <p class="modal-intro">Projects exploring automated systems, industrial controls, robotics, and manufacturing
+            technology.</p>
+        <div class="workshop-empty">
+            <span class="empty-icon" aria-hidden="true">⚙</span>
+            <h3>Future automation projects</h3>
+            <p>I’m looking forward to building increasingly complex automated systems as my technical skills develop.
+            </p>
+        </div>
+        <div class="grid personal-project-grid">
+            <!-- ADD ROBOTICS PROJECT CARDS HERE -->
+        </div>
+    </template>
+
+    <template id="aerospace-workshop" data-title="Aerospace &amp; Space Technology">
+        <p class="modal-intro">Independent engineering explorations inspired by spacecraft, mechanical systems, and
+            space technology.</p>
+        <div class="workshop-empty">
+            <span class="empty-icon" aria-hidden="true">✦</span>
+            <h3>More to explore!</h3>
+            <p>Future aerospace-inspired designs and engineering projects will be shared here.</p>
+        </div>
+        <div class="grid personal-project-grid">
+            <!-- ADD AEROSPACE PROJECT CARDS HERE -->
+        </div>
+    </template>
+
+    <!-- COPY THIS EXAMPLE INTO A PERSONAL PROJECT GRID WHEN READY.
+<article class="card project-card">
+    <div class="project-image">
+        <span class="image-fallback" aria-hidden="true">⚙<small>Project title</small></span>
+        <img src="assets/projects/my-project.jpg" alt="My project" loading="lazy">
     </div>
+    <div class="project-content">
+        <span class="project-status">In Development</span>
+        <h3>Project Title</h3>
+        <p class="small-text">Project date</p>
+        <p>Short project description.</p>
+        <span class="tag">Technical skill</span>
+        <details>
+            <summary>Explore Project</summary>
+            <div class="details-content">
+                <h4>Project Overview</h4><p>Describe your project.</p>
+                <h4>Project Objective</h4><p>Describe the objective.</p>
+                <h4>Tools &amp; Technologies</h4><p>List the tools used.</p>
+                <h4>Technical Approach</h4><p>Describe your approach.</p>
+                <h4>Challenges &amp; Solutions</h4><p>Describe your challenges.</p>
+                <h4>Results</h4><p>Describe actual testing and results.</p>
+                <h4>Lessons Learned</h4><p>Describe what you learned.</p>
+                <h4>Future Improvements</h4><p>Describe next steps.</p>
+            </div>
+        </details>
+    </div>
+</article>
+END EXAMPLE -->
 
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      EDIT HERE: ENGINEERING PROJECTS
 
      Duplicate any project-card to add
@@ -286,1797 +490,1393 @@
      which filters display the card.
 ======================================= -->
 
-<section id="projects" class="white-section">
+    <section id="projects" class="white-section">
 
-        <div class="grid" id="project-gallery">
+        <div class="container">
 
-        <!-- ======================================
-            PROJECT 1: AUTOMATIC WHITEBOARD ERASER
-        ======================================= -->
+            <div class="section-heading reveal">
 
-        <article class="card project-card"
-                data-category="academic mechanical robotics">
-
-            <div class="project-image">
-                <img src="assets/projects/whiteboard-eraser.jpg"
-                    alt="Automatic whiteboard eraser senior design project"
-                    loading="lazy">
-            </div>
-
-            <div class="project-content">
-
-                <span class="project-status">
-                    Senior Design
+                <span class="eyebrow">
+                    Design · Analysis · Innovation
                 </span>
 
-                <h3>Automatic Whiteboard Eraser</h3>
-
-                <p class="small-text">
-                    January 2025 – August 2025
-                </p>
+                <h2>Engineering Projects</h2>
 
                 <p>
-                    Designed and prototyped an automated
-                    whiteboard erasing system intended to
-                    reduce the time teachers spend manually
-                    erasing whiteboards.
+                    From ideas and calculations to designs
+                    and prototypes. Explore my academic
+                    engineering experience and independent
+                    technical projects as I continue
+                    developing my engineering skills.
                 </p>
 
-                <span class="tag">Mechanical Design</span>
-                <span class="tag">Automation</span>
-                <span class="tag">Prototyping</span>
-                <span class="tag">Project Management</span>
+            </div>
 
-                <details>
+            <div class="filter-buttons" aria-label="Filter engineering projects">
 
-                    <summary>Explore Project</summary>
+                <button class="filter-btn active" data-filter="all" aria-pressed="true">
+                    All Projects
+                </button>
 
-                    <div class="details-content">
+                <button class="filter-btn" data-filter="academic" aria-pressed="false">
+                    Academic
+                </button>
 
-                        <h4>Project Overview</h4>
+                <button class="filter-btn" data-filter="mechanical" aria-pressed="false">
+                    Mechanical
+                </button>
 
-                        <p>
-                            In this senior design project,
-                            our team designed and prototyped
-                            an automated whiteboard erasing
-                            system intended to support teachers
-                            by reducing time spent on manual
-                            erasing.
-                        </p>
+                <button class="filter-btn" data-filter="manufacturing" aria-pressed="false">
+                    Manufacturing
+                </button>
 
-                        <h4>My Role</h4>
+                <button class="filter-btn" data-filter="robotics" aria-pressed="false">
+                    Robotics
+                </button>
 
-                        <p>
-                            I served as both Project Manager
-                            and Lead Technical Designer,
-                            guiding customer requirement
-                            development, concept evaluation,
-                            mechanical layout, and early
-                            prototype iterations.
-                        </p>
+                <button class="filter-btn" data-filter="software" aria-pressed="false">
+                    Programming
+                </button>
 
-                        <h4>Design Objectives</h4>
+                <button class="filter-btn" data-filter="aerospace" aria-pressed="false">
+                    Aerospace
+                </button>
 
-                        <ul>
-                            <li>Reduce manual erasing time.</li>
-                            <li>Maintain quiet operation.</li>
-                            <li>Provide quick and effective erasing.</li>
-                            <li>Minimize maintenance requirements.</li>
-                            <li>Support self-sufficient classroom use.</li>
-                        </ul>
+            </div>
 
-                        <h4>Engineering Approach</h4>
+            <div class="grid" id="project-gallery">
 
-                        <p>
-                            Our team evaluated design concepts,
-                            developed the mechanical layout,
-                            and worked through early prototype
-                            iterations based on customer
-                            requirements and practical
-                            classroom considerations.
-                        </p>
-
-                        <h4>Engineering Skills Applied</h4>
-
-                        <p>
-                            Mechanical design, automation,
-                            customer requirements, concept
-                            evaluation, prototyping, teamwork,
-                            and project management.
-                        </p>
-
+                <!-- EDIT HERE: Automatic Whiteboard Eraser -->
+                <article class="card project-card" data-category="academic mechanical robotics">
+                    <div class="project-image">
+                        <span class="image-fallback" aria-hidden="true">⚙<small>Automatic Whiteboard
+                                Eraser</small></span>
+                        <img src="assets/projects/eng_project1.png" alt="Automatic Whiteboard Eraser cover image"
+                            loading="lazy">
                     </div>
-
-                </details>
-
-            </div>
-
-        </article>
-
-
-        <!-- ======================================
-            PROJECT 2: LANDING GEAR MECHANISM
-        ======================================= -->
-
-        <article class="card project-card"
-                data-category="academic mechanical aerospace">
-
-            <div class="project-image">
-                <img src="assets/projects/landing-gear.jpg"
-                    alt="Aircraft landing gear four-bar linkage design"
-                    loading="lazy">
-            </div>
-
-            <div class="project-content">
-
-                <span class="project-status">
-                    Kinematic Design &amp; Analysis
-                </span>
-
-                <h3>Landing Gear Mechanism</h3>
-
-                <p class="small-text">
-                    August 2024 – December 2024
-                </p>
-
-                <p>
-                    Designed and analyzed a four-bar
-                    linkage mechanism for aircraft
-                    landing gear, evaluating its
-                    geometry and motion using MATLAB
-                    and SolidWorks.
-                </p>
-
-                <span class="tag">MATLAB</span>
-                <span class="tag">SolidWorks</span>
-                <span class="tag">Kinematics</span>
-                <span class="tag">Aerospace</span>
-
-                <details>
-
-                    <summary>Explore Project</summary>
-
-                    <div class="details-content">
-
-                        <h4>Project Overview</h4>
-
-                        <p>
-                            This project explored kinematic
-                            behavior in a four-bar linkage
-                            used in aircraft landing gear
-                            systems.
-                        </p>
-
-                        <h4>Engineering Objective</h4>
-
-                        <p>
-                            Determine suitable linkage lengths
-                            and evaluate the mechanism's
-                            motion to establish its
-                            kinematic feasibility.
-                        </p>
-
-                        <h4>Technical Analysis</h4>
-
-                        <p>
-                            We calculated optimal linkage
-                            lengths and analyzed position,
-                            velocity, acceleration, and
-                            jerk for each point of the
-                            mechanism using MATLAB.
-                        </p>
-
-                        <h4>CAD Modeling</h4>
-
-                        <p>
-                            The final design was modeled
-                            in SolidWorks to communicate
-                            the mechanism's geometry and
-                            functional motion.
-                        </p>
-
-                        <h4>Engineering Skills Applied</h4>
-
-                        <p>
-                            Four-bar linkage design,
-                            kinematic analysis, motion
-                            analysis, MATLAB, SolidWorks,
-                            and mechanical modeling.
-                        </p>
-
+                    <div class="project-content">
+                        <span class="project-status">Senior Design</span>
+                        <h3>Automatic Whiteboard Eraser</h3>
+                        <p class="small-text">January 2025 – August 2025</p>
+                        <p>Designed and prototyped an automated whiteboard erasing system intended to reduce the time
+                            teachers spend manually erasing whiteboards.</p>
+                        <span class="tag">Mechanical Design</span>
+                        <span class="tag">Automation</span>
+                        <span class="tag">Prototyping</span>
+                        <span class="tag">Project Management</span>
+                        <details>
+                            <summary>Explore Project</summary>
+                            <div class="details-content">
+                                <h4>Project Overview</h4>
+                                <p>In this senior design project, our team designed and prototyped an automated
+                                    whiteboard erasing system intended to support teachers by reducing time spent on
+                                    manual erasing.</p>
+                                <h4>My Role</h4>
+                                <p>I served as both Project Manager and Lead Technical Designer, guiding customer
+                                    requirement development, concept evaluation, mechanical layout, and early prototype
+                                    iterations.</p>
+                                <h4>Design Objectives</h4>
+                                <ul>
+                                    <li>Reduce manual erasing time.</li>
+                                    <li>Maintain quiet operation.</li>
+                                    <li>Provide quick and effective erasing.</li>
+                                    <li>Minimize maintenance requirements.</li>
+                                    <li>Support self-sufficient classroom use.</li>
+                                </ul>
+                                <h4>Engineering Approach</h4>
+                                <p>Our team evaluated design concepts, developed the mechanical layout, and worked
+                                    through early prototype iterations based on customer requirements and practical
+                                    classroom considerations.</p>
+                                <h4>Engineering Skills Applied</h4>
+                                <p>Mechanical design, automation, customer requirements, concept evaluation,
+                                    prototyping, teamwork, and project management.</p>
+                            </div>
+                        </details>
                     </div>
+                </article>
 
-                </details>
-
-            </div>
-
-        </article>
-
-
-        <!-- ======================================
-            PROJECT 3: 5-SPEED TRANSMISSION
-        ======================================= -->
-
-        <article class="card project-card"
-                data-category="academic mechanical">
-
-            <div class="project-image">
-                <img src="assets/projects/transmission.jpg"
-                    alt="Five-speed automotive transmission CAD assembly"
-                    loading="lazy">
-            </div>
-
-            <div class="project-content">
-
-                <span class="project-status">
-                    Machine Design II
-                </span>
-
-                <h3>5-Speed Transmission Design</h3>
-
-                <p class="small-text">
-                    August 2024 – December 2024
-                </p>
-
-                <p>
-                    Engineered a five-speed automotive
-                    transmission designed around
-                    Ford F-150 towing load requirements,
-                    including gear, shaft, and bearing
-                    calculations.
-                </p>
-
-                <span class="tag">Fusion 360</span>
-                <span class="tag">Machine Design</span>
-                <span class="tag">Gear Design</span>
-                <span class="tag">Mechanical Analysis</span>
-
-                <details>
-
-                    <summary>Explore Project</summary>
-
-                    <div class="details-content">
-
-                        <h4>Project Overview</h4>
-
-                        <p>
-                            Our team engineered a five-speed
-                            transmission capable of powering
-                            a Ford F-150 under towing load
-                            conditions.
-                        </p>
-
-                        <h4>Engineering Objective</h4>
-
-                        <p>
-                            Develop a transmission design
-                            that accounts for drivetrain
-                            requirements, gear ratios,
-                            component dimensions, and
-                            mechanical loading conditions.
-                        </p>
-
-                        <h4>Design Calculations</h4>
-
-                        <ul>
-                            <li>Transmission gear ratios</li>
-                            <li>Gear geometry</li>
-                            <li>Shaft dimensions</li>
-                            <li>Bearing requirements</li>
-                            <li>Mechanical keys</li>
-                            <li>Force reactions</li>
-                        </ul>
-
-                        <h4>CAD Assembly</h4>
-
-                        <p>
-                            The complete transmission
-                            assembly was modeled in
-                            Fusion 360 to visualize
-                            the final drivetrain
-                            architecture.
-                        </p>
-
-                        <h4>Engineering Skills Applied</h4>
-
-                        <p>
-                            Machine design, gear geometry,
-                            shaft design, bearing selection,
-                            force analysis, mechanical
-                            calculations, and CAD assembly
-                            modeling.
-                        </p>
-
+                <!-- EDIT HERE: Landing Gear Mechanism -->
+                <article class="card project-card" data-category="academic mechanical aerospace">
+                    <div class="project-image">
+                        <span class="image-fallback" aria-hidden="true">⚙<small>Landing Gear Mechanism</small></span>
+                        <img src="assets/projects/eng_project2.png" alt="Landing Gear Mechanism cover image"
+                            loading="lazy">
                     </div>
-
-                </details>
-
-            </div>
-
-        </article>
-
-
-        <!-- ======================================
-            PROJECT 4: HEAT SINK DESIGN
-        ======================================= -->
-
-        <article class="card project-card"
-                data-category="academic mechanical">
-
-            <div class="project-image">
-                <img src="assets/projects/heat-sink.jpg"
-                    alt="Heat sink design and thermal analysis"
-                    loading="lazy">
-            </div>
-
-            <div class="project-content">
-
-                <span class="project-status">
-                    Heat Transfer
-                </span>
-
-                <h3>Heat Sink Design</h3>
-
-                <p class="small-text">
-                    January 2025 – May 2025
-                </p>
-
-                <p>
-                    Evaluated and redesigned an existing
-                    heat sink to improve thermal performance
-                    around sensitive electronics using
-                    finite element analysis.
-                </p>
-
-                <span class="tag">ANSYS</span>
-                <span class="tag">FEA</span>
-                <span class="tag">Heat Transfer</span>
-                <span class="tag">Thermal Analysis</span>
-
-                <details>
-
-                    <summary>Explore Project</summary>
-
-                    <div class="details-content">
-
-                        <h4>Project Overview</h4>
-
-                        <p>
-                            This individual project involved
-                            evaluating an existing heat sink
-                            and redesigning it to improve
-                            thermal performance around
-                            sensitive electronics.
-                        </p>
-
-                        <h4>Engineering Objective</h4>
-
-                        <p>
-                            Investigate how changes to
-                            heat sink geometry influence
-                            heat removal effectiveness
-                            and overall thermal performance.
-                        </p>
-
-                        <h4>Simulation and Analysis</h4>
-
-                        <p>
-                            Both the baseline and improved
-                            designs were modeled and compared
-                            using Finite Element Analysis
-                            in ANSYS to quantify heat
-                            removal effectiveness.
-                        </p>
-
-                        <h4>Project Findings</h4>
-
-                        <p>
-                            The project demonstrated how
-                            targeted geometry changes can
-                            enhance thermal efficiency.
-                        </p>
-
-                        <h4>Engineering Skills Applied</h4>
-
-                        <p>
-                            Heat transfer, thermal analysis,
-                            finite element analysis,
-                            comparative design evaluation,
-                            and ANSYS simulation.
-                        </p>
-
+                    <div class="project-content">
+                        <span class="project-status">Kinematic Design &amp; Analysis</span>
+                        <h3>Landing Gear Mechanism</h3>
+                        <p class="small-text">August 2024 – December 2024</p>
+                        <p>Designed and analyzed a four-bar linkage mechanism for aircraft landing gear, evaluating its
+                            geometry and motion using MATLAB and SolidWorks.</p>
+                        <span class="tag">MATLAB</span>
+                        <span class="tag">SolidWorks</span>
+                        <span class="tag">Kinematics</span>
+                        <span class="tag">Aerospace</span>
+                        <details>
+                            <summary>Explore Project</summary>
+                            <div class="details-content">
+                                <h4>Project Overview</h4>
+                                <p>This project explored kinematic behavior in a four-bar linkage used in aircraft
+                                    landing gear systems.</p>
+                                <h4>Engineering Objective</h4>
+                                <p>Determine suitable linkage lengths and evaluate the mechanism’s motion to establish
+                                    its kinematic feasibility.</p>
+                                <h4>Technical Analysis</h4>
+                                <p>We calculated optimal linkage lengths and analyzed position, velocity, acceleration,
+                                    and jerk for each point of the mechanism using MATLAB.</p>
+                                <h4>CAD Modeling</h4>
+                                <p>The final design was modeled in SolidWorks to communicate the mechanism’s geometry
+                                    and functional motion.</p>
+                                <h4>Engineering Skills Applied</h4>
+                                <p>Four-bar linkage design, kinematic analysis, motion analysis, MATLAB, SolidWorks, and
+                                    mechanical modeling.</p>
+                            </div>
+                        </details>
                     </div>
+                </article>
 
-                </details>
-
-            </div>
-
-        </article>
-
-
-        <!-- ======================================
-            PROJECT 5: DRUM BRAKE DESIGN
-        ======================================= -->
-
-        <article class="card project-card"
-                data-category="academic mechanical">
-
-            <div class="project-image">
-                <img src="assets/projects/drum-brake.jpg"
-                    alt="Automotive drum brake mechanical design"
-                    loading="lazy">
-            </div>
-
-            <div class="project-content">
-
-                <span class="project-status">
-                    Dynamic Systems
-                </span>
-
-                <h3>Drum Brake Design</h3>
-
-                <p class="small-text">
-                    August 2023 – December 2023
-                </p>
-
-                <p>
-                    Analyzed the dynamics, forces,
-                    loading conditions, and mechanical
-                    behavior of an automotive drum
-                    brake system.
-                </p>
-
-                <span class="tag">MATLAB</span>
-                <span class="tag">Creo</span>
-                <span class="tag">SolidWorks</span>
-                <span class="tag">Dynamic Systems</span>
-
-                <details>
-
-                    <summary>Explore Project</summary>
-
-                    <div class="details-content">
-
-                        <h4>Project Overview</h4>
-
-                        <p>
-                            Our team analyzed the dynamics
-                            and forces within an automotive
-                            drum brake system.
-                        </p>
-
-                        <h4>Engineering Objective</h4>
-
-                        <p>
-                            Understand the loading conditions,
-                            force interactions, and mechanical
-                            behavior of the braking system
-                            through engineering analysis.
-                        </p>
-
-                        <h4>Technical Approach</h4>
-
-                        <p>
-                            We developed force diagrams,
-                            performed calculations using
-                            MATLAB, and modeled component
-                            stresses in Creo and SolidWorks.
-                        </p>
-
-                        <h4>Engineering Application</h4>
-
-                        <p>
-                            The project connected theoretical
-                            system dynamics with real
-                            mechanical component performance.
-                        </p>
-
-                        <h4>Engineering Skills Applied</h4>
-
-                        <p>
-                            Dynamic systems, force analysis,
-                            mechanical modeling, stress
-                            analysis, MATLAB, Creo, and
-                            SolidWorks.
-                        </p>
-
+                <!-- EDIT HERE: 5-Speed Transmission Design -->
+                <article class="card project-card" data-category="academic mechanical">
+                    <div class="project-image">
+                        <span class="image-fallback" aria-hidden="true">⚙<small>5-Speed Transmission
+                                Design</small></span>
+                        <img src="assets/projects/eng_project3.png" alt="5-Speed Transmission Design cover image"
+                            loading="lazy">
                     </div>
-
-                </details>
-
-            </div>
-
-        </article>
-
-
-        <!-- ======================================
-            PROJECT 6: STIRLING ENGINE
-        ======================================= -->
-
-        <article class="card project-card"
-                data-category="academic mechanical manufacturing">
-
-            <div class="project-image">
-                <img src="assets/projects/stirling-engine.jpg"
-                    alt="Stirling engine design and machined prototype"
-                    loading="lazy">
-            </div>
-
-            <div class="project-content">
-
-                <span class="project-status">
-                    Thermodynamics
-                </span>
-
-                <h3>Stirling Engine</h3>
-
-                <p class="small-text">
-                    August 2022 – December 2022
-                </p>
-
-                <p>
-                    Studied, designed, and manufactured
-                    a physical Stirling engine prototype,
-                    combining thermodynamic analysis
-                    with hands-on machining and fabrication.
-                </p>
-
-                <span class="tag">Thermodynamics</span>
-                <span class="tag">CAD</span>
-                <span class="tag">Machining</span>
-                <span class="tag">Prototyping</span>
-
-                <details>
-
-                    <summary>Explore Project</summary>
-
-                    <div class="details-content">
-
-                        <h4>Project Overview</h4>
-
-                        <p>
-                            In this project, I studied
-                            the thermodynamic cycle of
-                            a Stirling engine and performed
-                            calculations to evaluate its
-                            operating processes.
-                        </p>
-
-                        <h4>Engineering Objective</h4>
-
-                        <p>
-                            Apply thermodynamic principles
-                            to the design and fabrication
-                            of a physical mechanical system.
-                        </p>
-
-                        <h4>Design and Analysis</h4>
-
-                        <p>
-                            I performed thermodynamic
-                            calculations and designed
-                            the engine in CAD.
-                        </p>
-
-                        <h4>Manufacturing and Prototyping</h4>
-
-                        <p>
-                            I manufactured a physical
-                            prototype in the machining
-                            lab to validate performance
-                            and mechanical function.
-                        </p>
-
-                        <h4>Engineering Skills Applied</h4>
-
-                        <p>
-                            Thermodynamic analysis,
-                            mechanical design, CAD modeling,
-                            machining, hands-on fabrication,
-                            and prototyping.
-                        </p>
-
+                    <div class="project-content">
+                        <span class="project-status">Machine Design II</span>
+                        <h3>5-Speed Transmission Design</h3>
+                        <p class="small-text">August 2024 – December 2024</p>
+                        <p>Engineered a five-speed automotive transmission designed around Ford F-150 towing load
+                            requirements, including gear, shaft, and bearing calculations.</p>
+                        <span class="tag">Fusion 360</span>
+                        <span class="tag">Machine Design</span>
+                        <span class="tag">Gear Design</span>
+                        <span class="tag">Mechanical Analysis</span>
+                        <details>
+                            <summary>Explore Project</summary>
+                            <div class="details-content">
+                                <h4>Project Overview</h4>
+                                <p>Our team engineered a five-speed transmission capable of powering a Ford F-150 under
+                                    towing load conditions.</p>
+                                <h4>Engineering Objective</h4>
+                                <p>Develop a transmission design that accounts for drivetrain requirements, gear ratios,
+                                    component dimensions, and mechanical loading conditions.</p>
+                                <h4>Design Calculations</h4>
+                                <ul>
+                                    <li>Transmission gear ratios</li>
+                                    <li>Gear geometry</li>
+                                    <li>Shaft dimensions</li>
+                                    <li>Bearing requirements</li>
+                                    <li>Mechanical keys</li>
+                                    <li>Force reactions</li>
+                                </ul>
+                                <h4>CAD Assembly</h4>
+                                <p>The complete transmission assembly was modeled in Fusion 360 to visualize the final
+                                    drivetrain architecture.</p>
+                                <h4>Engineering Skills Applied</h4>
+                                <p>Machine design, gear geometry, shaft design, bearing selection, force analysis,
+                                    mechanical calculations, and CAD assembly modeling.</p>
+                            </div>
+                        </details>
                     </div>
+                </article>
 
-                </details>
+                <!-- EDIT HERE: Heat Sink Design -->
+                <article class="card project-card" data-category="academic mechanical">
+                    <div class="project-image">
+                        <span class="image-fallback" aria-hidden="true">⚙<small>Heat Sink Design</small></span>
+                        <img src="assets/projects/eng_project4.png" alt="Heat Sink Design cover image" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-status">Heat Transfer</span>
+                        <h3>Heat Sink Design</h3>
+                        <p class="small-text">January 2025 – May 2025</p>
+                        <p>Evaluated and redesigned an existing heat sink to improve thermal performance around
+                            sensitive electronics using finite element analysis.</p>
+                        <span class="tag">ANSYS</span>
+                        <span class="tag">FEA</span>
+                        <span class="tag">Heat Transfer</span>
+                        <span class="tag">Thermal Analysis</span>
+                        <details>
+                            <summary>Explore Project</summary>
+                            <div class="details-content">
+                                <h4>Project Overview</h4>
+                                <p>This individual project involved evaluating an existing heat sink and redesigning it
+                                    to improve thermal performance around sensitive electronics.</p>
+                                <h4>Engineering Objective</h4>
+                                <p>Investigate how changes to heat sink geometry influence heat removal effectiveness
+                                    and overall thermal performance.</p>
+                                <h4>Simulation and Analysis</h4>
+                                <p>Both the baseline and improved designs were modeled and compared using Finite Element
+                                    Analysis in ANSYS to quantify heat removal effectiveness.</p>
+                                <h4>Project Findings</h4>
+                                <p>The project demonstrated how targeted geometry changes can enhance thermal
+                                    efficiency.</p>
+                                <h4>Engineering Skills Applied</h4>
+                                <p>Heat transfer, thermal analysis, finite element analysis, comparative design
+                                    evaluation, and ANSYS simulation.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- EDIT HERE: Drum Brake Design -->
+                <article class="card project-card" data-category="academic mechanical">
+                    <div class="project-image">
+                        <span class="image-fallback" aria-hidden="true">⚙<small>Drum Brake Design</small></span>
+                        <img src="assets/projects/eng_project5.png" alt="Drum Brake Design cover image" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-status">Dynamic Systems</span>
+                        <h3>Drum Brake Design</h3>
+                        <p class="small-text">August 2023 – December 2023</p>
+                        <p>Analyzed the dynamics, forces, loading conditions, and mechanical behavior of an automotive
+                            drum brake system.</p>
+                        <span class="tag">MATLAB</span>
+                        <span class="tag">Creo</span>
+                        <span class="tag">SolidWorks</span>
+                        <span class="tag">Dynamic Systems</span>
+                        <details>
+                            <summary>Explore Project</summary>
+                            <div class="details-content">
+                                <h4>Project Overview</h4>
+                                <p>Our team analyzed the dynamics and forces within an automotive drum brake system.</p>
+                                <h4>Engineering Objective</h4>
+                                <p>Understand the loading conditions, force interactions, and mechanical behavior of the
+                                    braking system through engineering analysis.</p>
+                                <h4>Technical Approach</h4>
+                                <p>We developed force diagrams, performed calculations using MATLAB, and modeled
+                                    component stresses in Creo and SolidWorks.</p>
+                                <h4>Engineering Application</h4>
+                                <p>The project connected theoretical system dynamics with real mechanical component
+                                    performance.</p>
+                                <h4>Engineering Skills Applied</h4>
+                                <p>Dynamic systems, force analysis, mechanical modeling, stress analysis, MATLAB, Creo,
+                                    and SolidWorks.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- EDIT HERE: Stirling Engine -->
+                <article class="card project-card" data-category="academic mechanical manufacturing">
+                    <div class="project-image">
+                        <span class="image-fallback" aria-hidden="true">⚙<small>Stirling Engine</small></span>
+                        <img src="assets/projects/eng_project6.png" alt="Stirling Engine cover image" loading="lazy">
+                    </div>
+                    <div class="project-content">
+                        <span class="project-status">Thermodynamics</span>
+                        <h3>Stirling Engine</h3>
+                        <p class="small-text">August 2022 – December 2022</p>
+                        <p>Studied, designed, and manufactured a physical Stirling engine prototype, combining
+                            thermodynamic analysis with hands-on machining and fabrication.</p>
+                        <span class="tag">Thermodynamics</span>
+                        <span class="tag">CAD</span>
+                        <span class="tag">Machining</span>
+                        <span class="tag">Prototyping</span>
+                        <details>
+                            <summary>Explore Project</summary>
+                            <div class="details-content">
+                                <h4>Project Overview</h4>
+                                <p>In this project, I studied the thermodynamic cycle of a Stirling engine and performed
+                                    calculations to evaluate its operating processes.</p>
+                                <h4>Engineering Objective</h4>
+                                <p>Apply thermodynamic principles to the design and fabrication of a physical mechanical
+                                    system.</p>
+                                <h4>Design and Analysis</h4>
+                                <p>I performed thermodynamic calculations and designed the engine in CAD.</p>
+                                <h4>Manufacturing and Prototyping</h4>
+                                <p>I manufactured a physical prototype in the machining lab to validate performance and
+                                    mechanical function.</p>
+                                <h4>Engineering Skills Applied</h4>
+                                <p>Thermodynamic analysis, mechanical design, CAD modeling, machining, hands-on
+                                    fabrication, and prototyping.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
 
             </div>
 
-        </article>
-
-</div>
-
-
-</section>
-
-<!-- ======================================
-     ENGINEERING WORKSHOP
-======================================= -->
-
-<section id="workshop" class="blue-section">
-
-    <div class="container">
-
-        <div class="section-heading reveal">
-
-            <span class="eyebrow">
-                My creative engineering space
-            </span>
-
-            <h2>The Engineering Workshop</h2>
-
-            <p>
-                Not every engineering project starts
-                with a perfectly defined problem or
-                ends with a perfectly functioning
-                prototype. Sometimes I simply want
-                to understand how something works
-                or see whether I can build it myself.
+            <p id="empty-projects" class="placeholder" style="text-align:center" hidden>
+                Projects in this category will be added
+                as my portfolio grows.
             </p>
 
         </div>
 
-        <p class="workshop-note">
-            Things I'm building, breaking,
-            fixing, and learning from.
-        </p>
+    </section>
 
-        <div class="grid">
-
-            <article class="card workshop-card reveal">
-
-                <div class="card-icon">⌨</div>
-
-                <span class="project-status">
-                    Learning Project
-                </span>
-
-                <h3>Python &amp; Engineering Tools</h3>
-
-                <p>
-                    Exploring how programming can
-                    simplify project management
-                    and manufacturing-related tasks
-                    through independent learning
-                    and fictional datasets.
-                </p>
-
-                <span class="tag">Python</span>
-                <span class="tag">Problem-Solving</span>
-
-            </article>
-
-            <article class="card workshop-card reveal">
-
-                <div class="card-icon">⚙</div>
-
-                <span class="project-status">
-                    Project Exploration
-                </span>
-
-                <h3>Mechanical &amp; CAD Projects</h3>
-
-                <p>
-                    Developing mechanical design
-                    skills through creative projects,
-                    CAD modeling, mechanisms,
-                    and prototyping.
-                </p>
-
-                <span class="tag">CAD</span>
-                <span class="tag">Mechanical Design</span>
-
-            </article>
-
-            <article class="card workshop-card reveal">
-
-                <div class="card-icon">⚡</div>
-
-                <span class="project-status">
-                    Learning &amp; Experimentation
-                </span>
-
-                <h3>Electronics &amp; Mechatronics</h3>
-
-                <p>
-                    Exploring microcontrollers,
-                    sensors, motors, and the
-                    integration of mechanical
-                    and electronic systems.
-                </p>
-
-                <span class="tag">Arduino</span>
-                <span class="tag">Electronics</span>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      EDIT HERE: PROFESSIONAL EXPERIENCE
 ======================================= -->
 
-<section id="experience">
+    <section id="experience">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading reveal">
+            <div class="section-heading reveal">
 
-            <span class="eyebrow">
-                Engineering beyond the classroom
-            </span>
+                <span class="eyebrow">
+                    Engineering beyond the classroom
+                </span>
 
-            <h2>Professional Experience</h2>
+                <h2>Professional Experience</h2>
 
-            <p>
-                My professional experiences have
-                allowed me to explore engineering,
-                industrial manufacturing, capital
-                projects, maintenance, and project
-                management in different environments.
-            </p>
+                <p>
+                    My professional experiences have
+                    allowed me to explore engineering,
+                    industrial manufacturing, capital
+                    projects, maintenance, and project
+                    management in different environments.
+                </p>
 
-        </div>
+            </div>
 
-        <!-- SPIKE ELECTRIC -->
+            <!-- SPIKE ELECTRIC -->
 
-        <article class="experience-card reveal">
+            <article class="experience-card reveal">
 
-            <div class="experience-header">
+                <div class="experience-header">
 
-                <div class="company-logo">
-                    SPIKE
+                    <div class="company-logo">
+                        SPIKE
+                    </div>
+
+                    <div>
+                        <h3>Spike Electric</h3>
+                        <div class="job-title">
+                            Project Manager I
+                        </div>
+                        <div class="job-date">
+                            Houston, Texas · Present
+                        </div>
+                    </div>
+
                 </div>
+
+                <p>
+                    As a Project Manager at Spike Electric,
+                    I manage custom electrical equipment
+                    projects from the initial sales handoff
+                    through engineering, procurement,
+                    manufacturing, testing, and shipment.
+                </p>
+
+                <p>
+                    One of my favorite parts of this role
+                    is working with different departments
+                    and understanding how their individual
+                    responsibilities come together to
+                    deliver a finished product.
+                </p>
 
                 <div>
-                    <h3>Spike Electric</h3>
-                    <div class="job-title">
-                        Project Manager I
+                    <span class="tag">Project Management</span>
+                    <span class="tag">Manufacturing Operations</span>
+                    <span class="tag">Procurement</span>
+                    <span class="tag">Production Planning</span>
+                    <span class="tag">Engineering Coordination</span>
+                </div>
+
+                <details>
+                    <summary>
+                        Responsibilities &amp; Experience
+                    </summary>
+
+                    <div class="details-content">
+
+                        <ul>
+
+                            <li>
+                                Manage multiple custom electrical
+                                equipment projects from initial
+                                sales handoff through engineering,
+                                procurement, manufacturing,
+                                testing, and shipment.
+                            </li>
+
+                            <li>
+                                Act as the main point of contact
+                                for customers, providing regular
+                                project updates, coordinating
+                                drawing reviews and approvals,
+                                and communicating changes
+                                throughout the project.
+                            </li>
+
+                            <li>
+                                Develop and maintain project
+                                schedules, track key milestones,
+                                and identify potential issues
+                                that could impact production
+                                or delivery.
+                            </li>
+
+                            <li>
+                                Work closely with Engineering,
+                                Purchasing, Production, Quality,
+                                Sales, and Shipping to solve
+                                problems and keep projects
+                                moving forward.
+                            </li>
+
+                            <li>
+                                Monitor material availability,
+                                supplier lead times, and
+                                purchasing progress to help
+                                ensure production has what
+                                it needs.
+                            </li>
+
+                            <li>
+                                Manage project scope, budgets,
+                                risks, and change orders while
+                                evaluating how changes affect
+                                cost, production, and delivery.
+                            </li>
+
+                            <li>
+                                Follow projects through
+                                manufacturing, working with
+                                production teams to address
+                                material shortages, fabrication
+                                challenges, and other issues
+                                that arise during the build.
+                            </li>
+
+                            <li>
+                                Look for opportunities to
+                                improve project execution,
+                                simplify processes, and
+                                strengthen collaboration
+                                between departments.
+                            </li>
+
+                        </ul>
+
+                        <h4>What I've Learned</h4>
+
+                        <p>
+                            Project management involves much
+                            more than maintaining schedules.
+                            It requires understanding
+                            dependencies, communicating
+                            effectively, adapting when plans
+                            change, and working with different
+                            teams to find practical solutions.
+                        </p>
+
                     </div>
-                    <div class="job-date">
-                        Houston, Texas · Present
+                </details>
+
+            </article>
+
+            <!-- VLS ENVIRONMENTAL SOLUTIONS -->
+
+            <article class="experience-card reveal">
+
+                <div class="experience-header">
+
+                    <div class="company-logo">
+                        VLS
                     </div>
-                </div>
 
-            </div>
+                    <div>
+                        <h3>VLS Environmental Solutions</h3>
 
-            <p>
-                As a Project Manager at Spike Electric,
-                I manage custom electrical equipment
-                projects from the initial sales handoff
-                through engineering, procurement,
-                manufacturing, testing, and shipment.
-            </p>
+                        <div class="job-title">
+                            Project Management Intern —
+                            Rail Division
+                        </div>
 
-            <p>
-                One of my favorite parts of this role
-                is working with different departments
-                and understanding how their individual
-                responsibilities come together to
-                deliver a finished product.
-            </p>
-
-            <div>
-                <span class="tag">Project Management</span>
-                <span class="tag">Manufacturing Operations</span>
-                <span class="tag">Procurement</span>
-                <span class="tag">Production Planning</span>
-                <span class="tag">Engineering Coordination</span>
-            </div>
-
-            <details>
-                <summary>
-                    Responsibilities &amp; Experience
-                </summary>
-
-                <div class="details-content">
-
-                    <ul>
-
-                        <li>
-                            Manage multiple custom electrical
-                            equipment projects from initial
-                            sales handoff through engineering,
-                            procurement, manufacturing,
-                            testing, and shipment.
-                        </li>
-
-                        <li>
-                            Act as the main point of contact
-                            for customers, providing regular
-                            project updates, coordinating
-                            drawing reviews and approvals,
-                            and communicating changes
-                            throughout the project.
-                        </li>
-
-                        <li>
-                            Develop and maintain project
-                            schedules, track key milestones,
-                            and identify potential issues
-                            that could impact production
-                            or delivery.
-                        </li>
-
-                        <li>
-                            Work closely with Engineering,
-                            Purchasing, Production, Quality,
-                            Sales, and Shipping to solve
-                            problems and keep projects
-                            moving forward.
-                        </li>
-
-                        <li>
-                            Monitor material availability,
-                            supplier lead times, and
-                            purchasing progress to help
-                            ensure production has what
-                            it needs.
-                        </li>
-
-                        <li>
-                            Manage project scope, budgets,
-                            risks, and change orders while
-                            evaluating how changes affect
-                            cost, production, and delivery.
-                        </li>
-
-                        <li>
-                            Follow projects through
-                            manufacturing, working with
-                            production teams to address
-                            material shortages, fabrication
-                            challenges, and other issues
-                            that arise during the build.
-                        </li>
-
-                        <li>
-                            Look for opportunities to
-                            improve project execution,
-                            simplify processes, and
-                            strengthen collaboration
-                            between departments.
-                        </li>
-
-                    </ul>
-
-                    <h4>What I've Learned</h4>
-
-                    <p>
-                        Project management involves much
-                        more than maintaining schedules.
-                        It requires understanding
-                        dependencies, communicating
-                        effectively, adapting when plans
-                        change, and working with different
-                        teams to find practical solutions.
-                    </p>
+                        <div class="job-date">
+                            May 2025 – June 2025
+                        </div>
+                    </div>
 
                 </div>
-            </details>
 
-        </article>
+                <p>
+                    VLS Environmental Solutions is an
+                    industrial waste management and
+                    specialty cleaning company serving
+                    rail, energy, chemical, manufacturing,
+                    and construction industries.
+                </p>
 
-        <!-- VLS ENVIRONMENTAL SOLUTIONS -->
-
-        <article class="experience-card reveal">
-
-            <div class="experience-header">
-
-                <div class="company-logo">
-                    VLS
-                </div>
+                <p>
+                    I worked in the Rail Division,
+                    supporting maintenance projects,
+                    new development initiatives,
+                    internal process standardization,
+                    and cross-functional project
+                    engineering tasks.
+                </p>
 
                 <div>
-                    <h3>VLS Environmental Solutions</h3>
-
-                    <div class="job-title">
-                        Project Management Intern —
-                        Rail Division
-                    </div>
-
-                    <div class="job-date">
-                        May 2025 – June 2025
-                    </div>
+                    <span class="tag">Project Governance</span>
+                    <span class="tag">Maintenance Support</span>
+                    <span class="tag">Workflow Standardization</span>
+                    <span class="tag">Risk Assessment</span>
+                    <span class="tag">Cross-Functional Collaboration</span>
                 </div>
 
-            </div>
+                <details>
 
-            <p>
-                VLS Environmental Solutions is an
-                industrial waste management and
-                specialty cleaning company serving
-                rail, energy, chemical, manufacturing,
-                and construction industries.
-            </p>
+                    <summary>
+                        Responsibilities &amp; Accomplishments
+                    </summary>
 
-            <p>
-                I worked in the Rail Division,
-                supporting maintenance projects,
-                new development initiatives,
-                internal process standardization,
-                and cross-functional project
-                engineering tasks.
-            </p>
+                    <div class="details-content">
 
-            <div>
-                <span class="tag">Project Governance</span>
-                <span class="tag">Maintenance Support</span>
-                <span class="tag">Workflow Standardization</span>
-                <span class="tag">Risk Assessment</span>
-                <span class="tag">Cross-Functional Collaboration</span>
-            </div>
+                        <ul>
 
-            <details>
+                            <li>
+                                Created formal project governance
+                                tools — including a Project
+                                Charter template and a structured
+                                Risk Matrix — that improved how
+                                engineering risks, constraints,
+                                and uncertainties were identified,
+                                documented, prioritized, and
+                                communicated.
+                            </li>
 
-                <summary>
-                    Responsibilities &amp; Accomplishments
-                </summary>
+                            <li>
+                                Supported capital improvement
+                                and maintenance-focused
+                                engineering projects, assisting
+                                with scope definition, data
+                                collection, vendor review, and
+                                solution evaluation for railcar
+                                cleaning system upgrades and
+                                facility modifications.
+                            </li>
 
-                <div class="details-content">
+                            <li>
+                                Contributed to new system
+                                development planning by
+                                evaluating equipment improvement
+                                opportunities, researching
+                                component requirements, and
+                                supporting project justification
+                                conversations with cross-functional
+                                engineering and operations
+                                personnel.
+                            </li>
 
-                    <ul>
+                            <li>
+                                Built visual communication
+                                materials, including process
+                                diagrams, breakdowns of engineering
+                                tasks, and documentation packets,
+                                that helped leadership and team
+                                members understand engineering
+                                decisions and alignment before
+                                execution.
+                            </li>
 
-                        <li>
-                            Created formal project governance
-                            tools — including a Project
-                            Charter template and a structured
-                            Risk Matrix — that improved how
-                            engineering risks, constraints,
-                            and uncertainties were identified,
-                            documented, prioritized, and
-                            communicated.
-                        </li>
+                            <li>
+                                Collaborated with engineers and
+                                managers daily to support project
+                                tracking, clarify next steps,
+                                maintain documentation, and keep
+                                teams aligned on deliverables —
+                                improving internal communication
+                                speed and reducing ambiguity.
+                            </li>
 
-                        <li>
-                            Supported capital improvement
-                            and maintenance-focused
-                            engineering projects, assisting
-                            with scope definition, data
-                            collection, vendor review, and
-                            solution evaluation for railcar
-                            cleaning system upgrades and
-                            facility modifications.
-                        </li>
+                            <li>
+                                Performed technical research
+                                and preliminary engineering
+                                analysis to support decisions
+                                around natural gas and compressed
+                                air systems, identifying
+                                efficiency improvement
+                                opportunities and informing
+                                maintenance recommendations.
+                            </li>
 
-                        <li>
-                            Contributed to new system
-                            development planning by
-                            evaluating equipment improvement
-                            opportunities, researching
-                            component requirements, and
-                            supporting project justification
-                            conversations with cross-functional
-                            engineering and operations
-                            personnel.
-                        </li>
+                        </ul>
 
-                        <li>
-                            Built visual communication
-                            materials, including process
-                            diagrams, breakdowns of engineering
-                            tasks, and documentation packets,
-                            that helped leadership and team
-                            members understand engineering
-                            decisions and alignment before
-                            execution.
-                        </li>
-
-                        <li>
-                            Collaborated with engineers and
-                            managers daily to support project
-                            tracking, clarify next steps,
-                            maintain documentation, and keep
-                            teams aligned on deliverables —
-                            improving internal communication
-                            speed and reducing ambiguity.
-                        </li>
-
-                        <li>
-                            Performed technical research
-                            and preliminary engineering
-                            analysis to support decisions
-                            around natural gas and compressed
-                            air systems, identifying
-                            efficiency improvement
-                            opportunities and informing
-                            maintenance recommendations.
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </details>
-
-        </article>
-
-        <!-- US GYPSUM -->
-
-        <article class="experience-card reveal">
-
-            <div class="experience-header">
-
-                <div class="company-logo">
-                    USG
-                </div>
-
-                <div>
-
-                    <h3>US Gypsum (USG)</h3>
-
-                    <div class="job-title">
-                        Project Engineering Co-op —
-                        DUROCK® Production Line
                     </div>
 
-                    <div class="job-date">
-                        January 2024 – August 2024
+                </details>
+
+            </article>
+
+            <!-- US GYPSUM -->
+
+            <article class="experience-card reveal">
+
+                <div class="experience-header">
+
+                    <div class="company-logo">
+                        USG
+                    </div>
+
+                    <div>
+
+                        <h3>US Gypsum (USG)</h3>
+
+                        <div class="job-title">
+                            Project Engineering Co-op —
+                            DUROCK® Production Line
+                        </div>
+
+                        <div class="job-date">
+                            January 2024 – August 2024
+                        </div>
+
                     </div>
 
                 </div>
 
-            </div>
+                <p>
+                    USG is a North American manufacturer
+                    of building materials including
+                    sheetrock, gypsum panels, and
+                    DUROCK® cement board.
+                </p>
 
-            <p>
-                USG is a North American manufacturer
-                of building materials including
-                sheetrock, gypsum panels, and
-                DUROCK® cement board.
-            </p>
+                <p>
+                    I worked on a DUROCK® production
+                    line supporting capital projects,
+                    equipment restoration, maintenance
+                    strategy, uptime improvement,
+                    and plant process optimization.
+                </p>
 
-            <p>
-                I worked on a DUROCK® production
-                line supporting capital projects,
-                equipment restoration, maintenance
-                strategy, uptime improvement,
-                and plant process optimization.
-            </p>
-
-            <!-- Confirm this financial figure is
+                <!-- Confirm this financial figure is
                  authorized for public disclosure
                  before publishing. -->
 
-            <div class="highlight-stat">
+                <div class="highlight-stat">
 
-                <strong>Approximately $3M</strong>
+                    <strong>Approximately $3M</strong>
 
-                In funding secured through project
-                proposals and justification packages
-                for equipment restoration and
-                facility upgrades.
-
-            </div>
-
-            <div>
-                <span class="tag">Capital Project Support</span>
-                <span class="tag">Industrial Manufacturing</span>
-                <span class="tag">Reliability &amp; Maintenance</span>
-                <span class="tag">Process Optimization</span>
-                <span class="tag">Technical Communication</span>
-            </div>
-
-            <details>
-
-                <summary>
-                    Responsibilities &amp; Accomplishments
-                </summary>
-
-                <div class="details-content">
-
-                    <ul>
-
-                        <li>
-                            Led multiple engineering projects
-                            from concept through early scoping
-                            and resource coordination, working
-                            with operations, maintenance,
-                            and reliability personnel to
-                            define needs, gather technical
-                            requirements, and evaluate
-                            solutions.
-                        </li>
-
-                        <li>
-                            Developed written project
-                            proposals and justification
-                            packages that secured
-                            approximately $3M in funding
-                            for equipment restoration and
-                            facility upgrades, enabling
-                            unused systems to be brought
-                            back online to improve plant
-                            capability.
-                        </li>
-
-                        <li>
-                            Supported improvements to the
-                            preventative maintenance planning
-                            process by mapping system-level
-                            constraints, identifying high-risk
-                            failure modes, and working with
-                            maintenance teams to refine
-                            task scheduling and documentation.
-                        </li>
-
-                        <li>
-                            Participated in Kaizen events
-                            and plant-floor problem-solving
-                            activities to identify bottlenecks,
-                            document current-state workflows,
-                            propose efficiency improvements,
-                            and evaluate implementation
-                            feasibility.
-                        </li>
-
-                        <li>
-                            Created engineering documentation,
-                            diagrams, and communication
-                            materials that improved clarity
-                            between engineering, operations,
-                            and leadership during project
-                            review and approval cycles.
-                        </li>
-
-                    </ul>
+                    In funding secured through project
+                    proposals and justification packages
+                    for equipment restoration and
+                    facility upgrades.
 
                 </div>
 
-            </details>
+                <div>
+                    <span class="tag">Capital Project Support</span>
+                    <span class="tag">Industrial Manufacturing</span>
+                    <span class="tag">Reliability &amp; Maintenance</span>
+                    <span class="tag">Process Optimization</span>
+                    <span class="tag">Technical Communication</span>
+                </div>
 
-        </article>
+                <details>
 
-    </div>
+                    <summary>
+                        Responsibilities &amp; Accomplishments
+                    </summary>
 
-</section>
+                    <div class="details-content">
 
-<!-- ======================================
+                        <ul>
+
+                            <li>
+                                Led multiple engineering projects
+                                from concept through early scoping
+                                and resource coordination, working
+                                with operations, maintenance,
+                                and reliability personnel to
+                                define needs, gather technical
+                                requirements, and evaluate
+                                solutions.
+                            </li>
+
+                            <li>
+                                Developed written project
+                                proposals and justification
+                                packages that secured
+                                approximately $3M in funding
+                                for equipment restoration and
+                                facility upgrades, enabling
+                                unused systems to be brought
+                                back online to improve plant
+                                capability.
+                            </li>
+
+                            <li>
+                                Supported improvements to the
+                                preventative maintenance planning
+                                process by mapping system-level
+                                constraints, identifying high-risk
+                                failure modes, and working with
+                                maintenance teams to refine
+                                task scheduling and documentation.
+                            </li>
+
+                            <li>
+                                Participated in Kaizen events
+                                and plant-floor problem-solving
+                                activities to identify bottlenecks,
+                                document current-state workflows,
+                                propose efficiency improvements,
+                                and evaluate implementation
+                                feasibility.
+                            </li>
+
+                            <li>
+                                Created engineering documentation,
+                                diagrams, and communication
+                                materials that improved clarity
+                                between engineering, operations,
+                                and leadership during project
+                                review and approval cycles.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </details>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ======================================
      INTERACTIVE CAREER TIMELINE
 ======================================= -->
 
-<section id="journey" class="blue-section">
+    <section id="journey" class="blue-section">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading reveal">
+            <div class="section-heading reveal">
 
-            <span class="eyebrow">
-                Every experience is a building block
-            </span>
-
-            <h2>My Engineering Journey</h2>
-
-            <p>
-                Explore some of the experiences
-                that have shaped my professional
-                and technical interests.
-            </p>
-
-        </div>
-
-        <div class="timeline">
-
-            <article class="timeline-item reveal">
-
-                <span class="timeline-date">
-                    January – August 2024
+                <span class="eyebrow">
+                    Every experience is a building block
                 </span>
 
-                <details>
-                    <summary>
-                        USG — Project Engineering Co-op
-                    </summary>
+                <h2>My Engineering Journey</h2>
 
-                    <div class="details-content">
-                        <p>
-                            Gained hands-on exposure to
-                            industrial manufacturing,
-                            capital projects, equipment
-                            restoration, maintenance,
-                            and continuous improvement.
-                        </p>
-                    </div>
-                </details>
-
-            </article>
-
-            <article class="timeline-item reveal">
-
-                <span class="timeline-date">
-                    May – June 2025
-                </span>
-
-                <details>
-                    <summary>
-                        VLS — Project Management Intern
-                    </summary>
-
-                    <div class="details-content">
-                        <p>
-                            Developed experience in project
-                            governance, industrial systems,
-                            risk assessment, and workflow
-                            standardization.
-                        </p>
-                    </div>
-                </details>
-
-            </article>
-
-            <article class="timeline-item reveal">
-
-                <span class="timeline-date">
-                    December 2025
-                </span>
-
-                <details>
-                    <summary>
-                        Mechanical Engineering Graduation
-                    </summary>
-
-                    <div class="details-content">
-                        <p>
-                            Graduated from Prairie View
-                            A&amp;M University with a
-                            Bachelor of Science in
-                            Mechanical Engineering
-                            and a final GPA of 3.14.
-                        </p>
-                    </div>
-                </details>
-
-            </article>
-
-            <article class="timeline-item reveal">
-
-                <span class="timeline-date">
-                    Present
-                </span>
-
-                <details open>
-                    <summary>
-                        Spike Electric — Project Manager I
-                    </summary>
-
-                    <div class="details-content">
-                        <p>
-                            Managing electrical equipment
-                            manufacturing projects and
-                            developing experience in
-                            engineering coordination,
-                            procurement, production,
-                            and project execution.
-                        </p>
-                    </div>
-                </details>
-
-            </article>
-
-            <article class="timeline-item reveal">
-
-                <span class="timeline-date">
-                    Looking Ahead
-                </span>
-
-                <details>
-                    <summary>
-                        Continuing My Engineering Journey
-                    </summary>
-
-                    <div class="details-content">
-                        <p>
-                            Continuing to explore
-                            manufacturing engineering,
-                            mechanical design, robotics,
-                            automation, and space technology
-                            through education and
-                            independent projects.
-                        </p>
-                    </div>
-                </details>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ======================================
-     EDIT HERE: EDUCATION
-======================================= -->
-
-<section id="education">
-
-    <div class="container">
-
-        <div class="section-heading reveal">
-            <span class="eyebrow">
-                My academic foundation
-            </span>
-            <h2>Education</h2>
-        </div>
-
-        <article class="education-card reveal">
-
-            <span class="eyebrow">
-                Prairie View, Texas
-            </span>
-
-            <h3 style="font-size:1.7rem">
-                Prairie View A&amp;M University
-            </h3>
-
-            <p>
-                Bachelor of Science in
-                Mechanical Engineering
-            </p>
-
-            <div class="education-stats">
-
-                <div class="education-stat">
-                    <span>Graduated</span>
-                    <strong>December 2025</strong>
-                </div>
-
-                <div class="education-stat">
-                    <span>Final GPA</span>
-                    <strong>3.14</strong>
-                </div>
+                <p>
+                    Explore some of the experiences
+                    that have shaped my professional
+                    and technical interests.
+                </p>
 
             </div>
 
-            <p>
-                My mechanical engineering education
-                provided me with a foundation in
-                engineering design, analysis, mechanics,
-                manufacturing, and technical
-                problem-solving.
-            </p>
+            <div class="timeline">
 
-            <p>
-                Through coursework, academic projects,
-                internships, and a project engineering
-                co-op, I developed an appreciation
-                for both the theoretical and practical
-                aspects of engineering.
-            </p>
+                <article class="timeline-item reveal">
 
-            <p>
-                I particularly enjoy opportunities
-                to apply engineering principles to
-                real-world challenges and understand
-                how different mechanical systems
-                work together.
-            </p>
+                    <span class="timeline-date">
+                        January – August 2024
+                    </span>
 
-        </article>
+                    <details>
+                        <summary>
+                            USG — Project Engineering Co-op
+                        </summary>
 
-    </div>
+                        <div class="details-content">
+                            <p>
+                                Gained hands-on exposure to
+                                industrial manufacturing,
+                                capital projects, equipment
+                                restoration, maintenance,
+                                and continuous improvement.
+                            </p>
+                        </div>
+                    </details>
 
-</section>
+                </article>
 
-<!-- ======================================
+                <article class="timeline-item reveal">
+
+                    <span class="timeline-date">
+                        May – June 2025
+                    </span>
+
+                    <details>
+                        <summary>
+                            VLS — Project Management Intern
+                        </summary>
+
+                        <div class="details-content">
+                            <p>
+                                Developed experience in project
+                                governance, industrial systems,
+                                risk assessment, and workflow
+                                standardization.
+                            </p>
+                        </div>
+                    </details>
+
+                </article>
+
+                <article class="timeline-item reveal">
+
+                    <span class="timeline-date">
+                        December 2025
+                    </span>
+
+                    <details>
+                        <summary>
+                            Mechanical Engineering Graduation
+                        </summary>
+
+                        <div class="details-content">
+                            <p>
+                                Graduated from Prairie View
+                                A&amp;M University with a
+                                Bachelor of Science in
+                                Mechanical Engineering
+                                and a final GPA of 3.14.
+                            </p>
+                        </div>
+                    </details>
+
+                </article>
+
+                <article class="timeline-item reveal">
+
+                    <span class="timeline-date">
+                        Present
+                    </span>
+
+                    <details open>
+                        <summary>
+                            Spike Electric — Project Manager I
+                        </summary>
+
+                        <div class="details-content">
+                            <p>
+                                Managing electrical equipment
+                                manufacturing projects and
+                                developing experience in
+                                engineering coordination,
+                                procurement, production,
+                                and project execution.
+                            </p>
+                        </div>
+                    </details>
+
+                </article>
+
+                <article class="timeline-item reveal">
+
+                    <span class="timeline-date">
+                        Looking Ahead
+                    </span>
+
+                    <details>
+                        <summary>
+                            Continuing My Engineering Journey
+                        </summary>
+
+                        <div class="details-content">
+                            <p>
+                                Continuing to explore
+                                manufacturing engineering,
+                                mechanical design, robotics,
+                                automation, and space technology
+                                through education and
+                                independent projects.
+                            </p>
+                        </div>
+                    </details>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ======================================
+     EDIT HERE: EDUCATION
+======================================= -->
+
+    <section id="education">
+
+        <div class="container">
+
+            <div class="section-heading reveal">
+                <span class="eyebrow">
+                    My academic foundation
+                </span>
+                <h2>Education</h2>
+            </div>
+
+            <article class="education-card reveal">
+
+                <span class="eyebrow">
+                    Prairie View, Texas
+                </span>
+
+                <h3 style="font-size:1.7rem">
+                    Prairie View A&amp;M University
+                </h3>
+
+                <p>
+                    Bachelor of Science in
+                    Mechanical Engineering
+                </p>
+
+                <div class="education-stats">
+
+                    <div class="education-stat">
+                        <span>Graduated</span>
+                        <strong>December 2025</strong>
+                    </div>
+
+                    <div class="education-stat">
+                        <span>Final GPA</span>
+                        <strong>3.14</strong>
+                    </div>
+
+                </div>
+
+                <p>
+                    My mechanical engineering education
+                    provided me with a foundation in
+                    engineering design, analysis, mechanics,
+                    manufacturing, and technical
+                    problem-solving.
+                </p>
+
+                <p>
+                    Through coursework, academic projects,
+                    internships, and a project engineering
+                    co-op, I developed an appreciation
+                    for both the theoretical and practical
+                    aspects of engineering.
+                </p>
+
+                <p>
+                    I particularly enjoy opportunities
+                    to apply engineering principles to
+                    real-world challenges and understand
+                    how different mechanical systems
+                    work together.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ======================================
      TECHNICAL SKILLS
 ======================================= -->
 
-<section id="skills" class="white-section">
+    <section id="skills" class="white-section">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading reveal">
+            <div class="section-heading reveal">
 
-            <span class="eyebrow">
-                Experience and technical foundations
-            </span>
+                <span class="eyebrow">
+                    Experience and technical foundations
+                </span>
 
-            <h2>Skills &amp; Capabilities</h2>
+                <h2>Skills &amp; Capabilities</h2>
+
+            </div>
+
+            <div class="grid">
+
+                <article class="card reveal">
+
+                    <div class="card-icon">⚙</div>
+
+                    <h3>Manufacturing &amp; Industrial</h3>
+
+                    <span class="tag">Industrial Manufacturing</span>
+                    <span class="tag">Capital Projects</span>
+                    <span class="tag">Maintenance Support</span>
+                    <span class="tag">Reliability</span>
+                    <span class="tag">Production Planning</span>
+                    <span class="tag">Material Management</span>
+                    <span class="tag">Kaizen</span>
+                    <span class="tag">Process Improvement</span>
+
+                </article>
+
+                <article class="card reveal">
+
+                    <div class="card-icon">📋</div>
+
+                    <h3>Project Management</h3>
+
+                    <span class="tag">Project Scheduling</span>
+                    <span class="tag">Risk Assessment</span>
+                    <span class="tag">Project Governance</span>
+                    <span class="tag">Scope Management</span>
+                    <span class="tag">Project Justification</span>
+                    <span class="tag">Procurement Coordination</span>
+                    <span class="tag">Technical Communication</span>
+                    <span class="tag">Cross-Functional Collaboration</span>
+
+                </article>
+
+                <article class="card reveal">
+
+                    <div class="card-icon">◇</div>
+
+                    <h3>Engineering Foundations</h3>
+
+                    <span class="tag">Mechanical Engineering</span>
+                    <span class="tag">Engineering Analysis</span>
+                    <span class="tag">Engineering Documentation</span>
+                    <span class="tag">Technical Research</span>
+                    <span class="tag">Mechanical Systems</span>
+                    <span class="tag">Engineering Design</span>
+
+                </article>
+
+            </div>
 
         </div>
 
-        <div class="grid">
+    </section>
 
-            <article class="card reveal">
-
-                <div class="card-icon">⚙</div>
-
-                <h3>Manufacturing &amp; Industrial</h3>
-
-                <span class="tag">Industrial Manufacturing</span>
-                <span class="tag">Capital Projects</span>
-                <span class="tag">Maintenance Support</span>
-                <span class="tag">Reliability</span>
-                <span class="tag">Production Planning</span>
-                <span class="tag">Material Management</span>
-                <span class="tag">Kaizen</span>
-                <span class="tag">Process Improvement</span>
-
-            </article>
-
-            <article class="card reveal">
-
-                <div class="card-icon">📋</div>
-
-                <h3>Project Management</h3>
-
-                <span class="tag">Project Scheduling</span>
-                <span class="tag">Risk Assessment</span>
-                <span class="tag">Project Governance</span>
-                <span class="tag">Scope Management</span>
-                <span class="tag">Project Justification</span>
-                <span class="tag">Procurement Coordination</span>
-                <span class="tag">Technical Communication</span>
-                <span class="tag">Cross-Functional Collaboration</span>
-
-            </article>
-
-            <article class="card reveal">
-
-                <div class="card-icon">◇</div>
-
-                <h3>Engineering Foundations</h3>
-
-                <span class="tag">Mechanical Engineering</span>
-                <span class="tag">Engineering Analysis</span>
-                <span class="tag">Engineering Documentation</span>
-                <span class="tag">Technical Research</span>
-                <span class="tag">Mechanical Systems</span>
-                <span class="tag">Engineering Design</span>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      CURRENTLY LEARNING
 ======================================= -->
 
-<section id="learning" class="blue-section">
+    <section id="learning" class="blue-section">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading reveal">
+            <div class="section-heading reveal">
 
-            <span class="eyebrow">
-                Curiosity is a lifelong skill
-            </span>
+                <span class="eyebrow">
+                    Curiosity is a lifelong skill
+                </span>
 
-            <h2>Always Learning, Always Building</h2>
+                <h2>Always Learning, Always Building</h2>
 
-            <p>
-                I'm interested in exploring different
-                engineering tools and technologies,
-                not just to expand my technical
-                knowledge, but to understand how
-                they can solve practical problems,
-                improve manufacturing processes,
-                and make people's jobs easier.
-            </p>
+                <p>
+                    I'm interested in exploring different
+                    engineering tools and technologies,
+                    not just to expand my technical
+                    knowledge, but to understand how
+                    they can solve practical problems,
+                    improve manufacturing processes,
+                    and make people's jobs easier.
+                </p>
+
+            </div>
+
+            <div class="grid">
+
+                <article class="card learning-card reveal">
+
+                    <div class="card-icon">⚙</div>
+
+                    <h3>Mechanical Design &amp; CAD</h3>
+
+                    <p>
+                        Developing my mechanical design
+                        skills through CAD and independent
+                        engineering projects, with an
+                        interest in mechanisms, tooling,
+                        fixtures, and manufacturing
+                        equipment.
+                    </p>
+
+                </article>
+
+                <article class="card learning-card reveal">
+
+                    <div class="card-icon">▥</div>
+
+                    <h3>Manufacturing &amp; Industrial Engineering</h3>
+
+                    <p>
+                        Exploring production efficiency,
+                        material flow, facility layouts,
+                        manufacturing methods, and
+                        continuous improvement.
+                    </p>
+
+                </article>
+
+                <article class="card learning-card reveal">
+
+                    <div class="card-icon">&lt;/&gt;</div>
+
+                    <h3>Programming &amp; Engineering Tools</h3>
+
+                    <p>
+                        Learning how programming can
+                        organize information, simplify
+                        repetitive tasks, support
+                        decision-making, and help solve
+                        manufacturing-related problems.
+                    </p>
+
+                </article>
+
+                <article class="card learning-card reveal">
+
+                    <div class="card-icon">⚡</div>
+
+                    <h3>Electronics &amp; Mechatronics</h3>
+
+                    <p>
+                        Exploring microcontrollers,
+                        sensors, motors, and how
+                        mechanical and electronic
+                        systems work together.
+                    </p>
+
+                </article>
+
+                <article class="card learning-card reveal">
+
+                    <div class="card-icon">🤖</div>
+
+                    <h3>Robotics &amp; Industrial Automation</h3>
+
+                    <p>
+                        Interested in learning more
+                        about industrial controls,
+                        PLCs, robotic systems,
+                        machine vision, and automated
+                        manufacturing equipment.
+                    </p>
+
+                </article>
+
+                <article class="card learning-card reveal">
+
+                    <div class="card-icon">✦</div>
+
+                    <h3>Aerospace &amp; Space Technology</h3>
+
+                    <p>
+                        Fascinated by spacecraft design,
+                        mechanical systems, and the
+                        engineering challenges involved
+                        in developing technology for
+                        space exploration.
+                    </p>
+
+                </article>
+
+            </div>
 
         </div>
 
-        <div class="grid">
+    </section>
 
-            <article class="card learning-card reveal">
-
-                <div class="card-icon">⚙</div>
-
-                <h3>Mechanical Design &amp; CAD</h3>
-
-                <p>
-                    Developing my mechanical design
-                    skills through CAD and independent
-                    engineering projects, with an
-                    interest in mechanisms, tooling,
-                    fixtures, and manufacturing
-                    equipment.
-                </p>
-
-            </article>
-
-            <article class="card learning-card reveal">
-
-                <div class="card-icon">▥</div>
-
-                <h3>Manufacturing &amp; Industrial Engineering</h3>
-
-                <p>
-                    Exploring production efficiency,
-                    material flow, facility layouts,
-                    manufacturing methods, and
-                    continuous improvement.
-                </p>
-
-            </article>
-
-            <article class="card learning-card reveal">
-
-                <div class="card-icon">&lt;/&gt;</div>
-
-                <h3>Programming &amp; Engineering Tools</h3>
-
-                <p>
-                    Learning how programming can
-                    organize information, simplify
-                    repetitive tasks, support
-                    decision-making, and help solve
-                    manufacturing-related problems.
-                </p>
-
-            </article>
-
-            <article class="card learning-card reveal">
-
-                <div class="card-icon">⚡</div>
-
-                <h3>Electronics &amp; Mechatronics</h3>
-
-                <p>
-                    Exploring microcontrollers,
-                    sensors, motors, and how
-                    mechanical and electronic
-                    systems work together.
-                </p>
-
-            </article>
-
-            <article class="card learning-card reveal">
-
-                <div class="card-icon">🤖</div>
-
-                <h3>Robotics &amp; Industrial Automation</h3>
-
-                <p>
-                    Interested in learning more
-                    about industrial controls,
-                    PLCs, robotic systems,
-                    machine vision, and automated
-                    manufacturing equipment.
-                </p>
-
-            </article>
-
-            <article class="card learning-card reveal">
-
-                <div class="card-icon">✦</div>
-
-                <h3>Aerospace &amp; Space Technology</h3>
-
-                <p>
-                    Fascinated by spacecraft design,
-                    mechanical systems, and the
-                    engineering challenges involved
-                    in developing technology for
-                    space exploration.
-                </p>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      EDIT HERE: CERTIFICATIONS
 
      Remove the hidden attribute when you
      have completed certifications to add.
 ======================================= -->
 
-<section id="certifications" hidden>
+    <section id="certifications" hidden>
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading">
-            <span class="eyebrow">
-                Continuing my education
-            </span>
-            <h2>Certifications &amp; Training</h2>
-        </div>
+            <div class="section-heading">
+                <span class="eyebrow">
+                    Continuing my education
+                </span>
+                <h2>Certifications &amp; Training</h2>
+            </div>
 
-        <div class="grid">
+            <div class="grid">
 
-            <article class="card">
-                <h3>Certification Name</h3>
-                <p>Issuing organization</p>
-                <p>Completion date</p>
-            </article>
+                <article class="card">
+                    <h3>Certification Name</h3>
+                    <p>Issuing organization</p>
+                    <p>Completion date</p>
+                </article>
 
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ======================================
-     INTERACTIVE PROBLEM-SOLVING PROCESS
-======================================= -->
-
-<section id="approach">
-
-    <div class="container">
-
-        <div class="section-heading reveal">
-
-            <span class="eyebrow">
-                How I think
-            </span>
-
-            <h2>My Approach to Problem-Solving</h2>
-
-            <p>
-                One of the reasons I pursued
-                engineering was because I wanted
-                to understand how things work.
-                One of the reasons I pursued
-                project management was because
-                I enjoy solving problems.
-            </p>
-
-            <p>
-                I believe effective problem-solving
-                starts with understanding the
-                problem before jumping to a solution.
-            </p>
-
-        </div>
-
-        <div class="process-steps">
-
-            <button class="process-btn active"
-                    data-step="0"
-                    aria-pressed="true">
-                <span>⌕</span>
-                Understand
-            </button>
-
-            <button class="process-btn"
-                    data-step="1"
-                    aria-pressed="false">
-                <span>✦</span>
-                Explore
-            </button>
-
-            <button class="process-btn"
-                    data-step="2"
-                    aria-pressed="false">
-                <span>✎</span>
-                Design
-            </button>
-
-            <button class="process-btn"
-                    data-step="3"
-                    aria-pressed="false">
-                <span>⚗</span>
-                Test
-            </button>
-
-            <button class="process-btn"
-                    data-step="4"
-                    aria-pressed="false">
-                <span>↻</span>
-                Improve
-            </button>
-
-        </div>
-
-        <div class="process-display"
-             aria-live="polite">
-
-            <h3 id="process-title">Understand</h3>
-
-            <p id="process-description">
-                Identify the problem, understand
-                the current situation, and ask
-                questions before assuming the cause.
-            </p>
-
-        </div>
-
-        <p class="small-text"
-           style="text-align:center;margin-top:15px">
-            Select each step to explore my approach.
-        </p>
-
-    </div>
-
-</section>
-
-<!-- ======================================
-     EDIT HERE: ABOUT ME
-======================================= -->
-
-<section id="about" class="white-section">
-
-    <div class="container about-layout">
-
-        <div class="about-photo reveal">
-
-            <!-- Replace this text with your photo:
-                 <img src="assets/about.jpg"
-                      alt="Jordyn outside of work">
-            -->
-
-            <div>
-                <div class="portrait-initials">JB</div>
-                <p>Add a personal photograph here.</p>
             </div>
 
         </div>
 
-        <div class="reveal">
+    </section>
 
-            <span class="eyebrow">
-                A little more personal
-            </span>
+    <!-- ======================================
+     INTERACTIVE PROBLEM-SOLVING PROCESS
+======================================= -->
 
-            <h2>A Little More About Me</h2>
+    <section id="approach">
 
-            <p>
-                Hi again! I'm Jordyn.
-            </p>
+        <div class="container">
 
-            <p>
-                I'm a mechanical engineering graduate,
-                project manager, and naturally curious
-                person who enjoys understanding how
-                things work.
-            </p>
+            <div class="section-heading reveal">
 
-            <p>
-                What I love about my current
-                professional experience is that
-                it allows me to explore both
-                engineering and problem-solving.
-                I'm learning how engineering and
-                manufacturing come together in
-                practice while developing my
-                communication and leadership skills.
-            </p>
+                <span class="eyebrow">
+                    How I think
+                </span>
 
-            <p>
-                I've also learned that growth
-                doesn't always come from having
-                the right answer immediately.
-                Sometimes it comes from asking
-                questions, trying something new,
-                making mistakes, and approaching
-                a problem differently.
-            </p>
+                <h2>My Approach to Problem-Solving</h2>
 
-            <p>
-                Outside of work, I enjoy being
-                creative, exploring new experiences,
-                learning new skills, and working
-                on projects simply because they
-                sound fun.
-            </p>
+                <p>
+                    One of the reasons I pursued
+                    engineering was because I wanted
+                    to understand how things work.
+                    One of the reasons I pursued
+                    project management was because
+                    I enjoy solving problems.
+                </p>
 
-            <p>
-                I'm excited to see where my
-                engineering interests take me
-                as I continue growing both
-                professionally and personally.
+                <p>
+                    I believe effective problem-solving
+                    starts with understanding the
+                    problem before jumping to a solution.
+                </p>
+
+            </div>
+
+            <div class="process-steps">
+
+                <button class="process-btn active" data-step="0" aria-pressed="true">
+                    <span>⌕</span>
+                    Understand
+                </button>
+
+                <button class="process-btn" data-step="1" aria-pressed="false">
+                    <span>✦</span>
+                    Explore
+                </button>
+
+                <button class="process-btn" data-step="2" aria-pressed="false">
+                    <span>✎</span>
+                    Design
+                </button>
+
+                <button class="process-btn" data-step="3" aria-pressed="false">
+                    <span>⚗</span>
+                    Test
+                </button>
+
+                <button class="process-btn" data-step="4" aria-pressed="false">
+                    <span>↻</span>
+                    Improve
+                </button>
+
+            </div>
+
+            <div class="process-display" aria-live="polite">
+
+                <h3 id="process-title">Understand</h3>
+
+                <p id="process-description">
+                    Identify the problem, understand
+                    the current situation, and ask
+                    questions before assuming the cause.
+                </p>
+
+            </div>
+
+            <p class="small-text" style="text-align:center;margin-top:15px">
+                Select each step to explore my approach.
             </p>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <!-- ======================================
+     EDIT HERE: ABOUT ME
+======================================= -->
 
-<!-- ======================================
+    <section id="about" class="white-section">
+
+        <div class="container about-layout">
+
+            <div class="about-photo reveal">
+
+                <!-- Replace this text with your photo:
+                 <img src="assets/about.jpg"
+                      alt="Jordyn outside of work">
+            -->
+
+                <div>
+                    <div class="portrait-initials">JB</div>
+                    <p>Add a personal photograph here.</p>
+                </div>
+
+            </div>
+
+            <div class="reveal">
+
+                <span class="eyebrow">
+                    A little more personal
+                </span>
+
+                <h2>A Little More About Me</h2>
+
+                <p>
+                    Hi again! I'm Jordyn.
+                </p>
+
+                <p>
+                    I'm a mechanical engineering graduate,
+                    project manager, and naturally curious
+                    person who enjoys understanding how
+                    things work.
+                </p>
+
+                <p>
+                    What I love about my current
+                    professional experience is that
+                    it allows me to explore both
+                    engineering and problem-solving.
+                    I'm learning how engineering and
+                    manufacturing come together in
+                    practice while developing my
+                    communication and leadership skills.
+                </p>
+
+                <p>
+                    I've also learned that growth
+                    doesn't always come from having
+                    the right answer immediately.
+                    Sometimes it comes from asking
+                    questions, trying something new,
+                    making mistakes, and approaching
+                    a problem differently.
+                </p>
+
+                <p>
+                    Outside of work, I enjoy being
+                    creative, exploring new experiences,
+                    learning new skills, and working
+                    on projects simply because they
+                    sound fun.
+                </p>
+
+                <p>
+                    I'm excited to see where my
+                    engineering interests take me
+                    as I continue growing both
+                    professionally and personally.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ======================================
      EDIT HERE: BEYOND ENGINEERING
 
      Replace the six hobby titles,
@@ -2086,197 +1886,185 @@
      Click each card to flip it.
 ======================================= -->
 
-<section id="hobbies" class="personal-section">
+    <section id="hobbies" class="personal-section">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading reveal">
+            <div class="section-heading reveal">
 
-            <span class="eyebrow">
-                There's more to me than engineering
-            </span>
+                <span class="eyebrow">
+                    There's more to me than engineering
+                </span>
 
-            <h2>Beyond Engineering</h2>
+                <h2>Beyond Engineering</h2>
 
-            <p>
-                As much as I enjoy engineering and
-                problem-solving, I also have plenty
-                of interests outside of work.
-                Here's a little glimpse into the
-                things I enjoy.
-            </p>
+                <p>
+                    As much as I enjoy engineering and
+                    problem-solving, I also have plenty
+                    of interests outside of work.
+                    Here's a little glimpse into the
+                    things I enjoy.
+                </p>
 
-            <p class="small-text">
-                Click any card to learn more!
-            </p>
+                <p class="small-text">
+                    Click any card to learn more!
+                </p>
+
+            </div>
+
+            <div class="grid">
+
+                <!-- HOBBY 1 -->
+
+                <button class="flip-card" aria-pressed="false">
+
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="hobby-icon">✈</div>
+                            <h3>Travel &amp; Adventure</h3>
+                            <span class="small-text">
+                                Click to explore
+                            </span>
+                        </div>
+
+                        <div class="flip-back" aria-hidden="true">
+                            <h3>Travel &amp; Adventure</h3>
+                            <p>
+                                I enjoy exploring new places
+                                and discovering different
+                                experiences.
+                                Replace with your original
+                                description if desired.
+                            </p>
+                            <span>↻</span>
+                        </div>
+
+                    </div>
+
+                </button>
+
+                <!-- HOBBY 2 -->
+
+                <button class="flip-card" aria-pressed="false">
+
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="hobby-icon">🍳</div>
+                            <h3>Cooking</h3>
+                            <span class="small-text">
+                                Click to explore
+                            </span>
+                        </div>
+
+                        <div class="flip-back" aria-hidden="true">
+                            <h3>Cooking</h3>
+                            <p>
+                                I enjoy cooking and trying
+                                new recipes when I have
+                                the opportunity.
+                            </p>
+                            <span>↻</span>
+                        </div>
+
+                    </div>
+
+                </button>
+
+                <!-- HOBBY 3 -->
+
+                <button class="flip-card" aria-pressed="false">
+
+                    <div class="flip-inner">
+
+                        <div class="flip-front">
+                            <div class="hobby-icon">🛠</div>
+                            <h3>Building Things</h3>
+                            <span class="small-text">
+                                Click to explore
+                            </span>
+                        </div>
+
+                        <div class="flip-back" aria-hidden="true">
+                            <h3>Building Things</h3>
+                            <p>
+                                I enjoy creative personal
+                                projects, experimenting
+                                with new ideas, and
+                                making things for fun.
+                            </p>
+                            <span>↻</span>
+                        </div>
+
+                    </div>
+
+                </button>
+
+                <!-- HOBBY 4 -->
+
+                <button class="flip-card" aria-pressed="false">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <div class="hobby-icon">✿</div>
+                            <h3>Personal Interest 4</h3>
+                            <span class="small-text">
+                                Click to explore
+                            </span>
+                        </div>
+                        <div class="flip-back" aria-hidden="true">
+                            <h3>Your Hobby</h3>
+                            <p>Add your original description.</p>
+                            <span>↻</span>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- HOBBY 5 -->
+
+                <button class="flip-card" aria-pressed="false">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <div class="hobby-icon">♡</div>
+                            <h3>Personal Interest 5</h3>
+                            <span class="small-text">
+                                Click to explore
+                            </span>
+                        </div>
+                        <div class="flip-back" aria-hidden="true">
+                            <h3>Your Hobby</h3>
+                            <p>Add your original description.</p>
+                            <span>↻</span>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- HOBBY 6 -->
+
+                <button class="flip-card" aria-pressed="false">
+                    <div class="flip-inner">
+                        <div class="flip-front">
+                            <div class="hobby-icon">☀</div>
+                            <h3>Personal Interest 6</h3>
+                            <span class="small-text">
+                                Click to explore
+                            </span>
+                        </div>
+                        <div class="flip-back" aria-hidden="true">
+                            <h3>Your Hobby</h3>
+                            <p>Add your original description.</p>
+                            <span>↻</span>
+                        </div>
+                    </div>
+                </button>
+
+            </div>
 
         </div>
 
-        <div class="grid">
+    </section>
 
-            <!-- HOBBY 1 -->
-
-            <button class="flip-card"
-                    aria-pressed="false">
-
-                <div class="flip-inner">
-
-                    <div class="flip-front">
-                        <div class="hobby-icon">✈</div>
-                        <h3>Travel &amp; Adventure</h3>
-                        <span class="small-text">
-                            Click to explore
-                        </span>
-                    </div>
-
-                    <div class="flip-back"
-                         aria-hidden="true">
-                        <h3>Travel &amp; Adventure</h3>
-                        <p>
-                            I enjoy exploring new places
-                            and discovering different
-                            experiences.
-                            Replace with your original
-                            description if desired.
-                        </p>
-                        <span>↻</span>
-                    </div>
-
-                </div>
-
-            </button>
-
-            <!-- HOBBY 2 -->
-
-            <button class="flip-card"
-                    aria-pressed="false">
-
-                <div class="flip-inner">
-
-                    <div class="flip-front">
-                        <div class="hobby-icon">🍳</div>
-                        <h3>Cooking</h3>
-                        <span class="small-text">
-                            Click to explore
-                        </span>
-                    </div>
-
-                    <div class="flip-back"
-                         aria-hidden="true">
-                        <h3>Cooking</h3>
-                        <p>
-                            I enjoy cooking and trying
-                            new recipes when I have
-                            the opportunity.
-                        </p>
-                        <span>↻</span>
-                    </div>
-
-                </div>
-
-            </button>
-
-            <!-- HOBBY 3 -->
-
-            <button class="flip-card"
-                    aria-pressed="false">
-
-                <div class="flip-inner">
-
-                    <div class="flip-front">
-                        <div class="hobby-icon">🛠</div>
-                        <h3>Building Things</h3>
-                        <span class="small-text">
-                            Click to explore
-                        </span>
-                    </div>
-
-                    <div class="flip-back"
-                         aria-hidden="true">
-                        <h3>Building Things</h3>
-                        <p>
-                            I enjoy creative personal
-                            projects, experimenting
-                            with new ideas, and
-                            making things for fun.
-                        </p>
-                        <span>↻</span>
-                    </div>
-
-                </div>
-
-            </button>
-
-            <!-- HOBBY 4 -->
-
-            <button class="flip-card"
-                    aria-pressed="false">
-                <div class="flip-inner">
-                    <div class="flip-front">
-                        <div class="hobby-icon">✿</div>
-                        <h3>Personal Interest 4</h3>
-                        <span class="small-text">
-                            Click to explore
-                        </span>
-                    </div>
-                    <div class="flip-back"
-                         aria-hidden="true">
-                        <h3>Your Hobby</h3>
-                        <p>Add your original description.</p>
-                        <span>↻</span>
-                    </div>
-                </div>
-            </button>
-
-            <!-- HOBBY 5 -->
-
-            <button class="flip-card"
-                    aria-pressed="false">
-                <div class="flip-inner">
-                    <div class="flip-front">
-                        <div class="hobby-icon">♡</div>
-                        <h3>Personal Interest 5</h3>
-                        <span class="small-text">
-                            Click to explore
-                        </span>
-                    </div>
-                    <div class="flip-back"
-                         aria-hidden="true">
-                        <h3>Your Hobby</h3>
-                        <p>Add your original description.</p>
-                        <span>↻</span>
-                    </div>
-                </div>
-            </button>
-
-            <!-- HOBBY 6 -->
-
-            <button class="flip-card"
-                    aria-pressed="false">
-                <div class="flip-inner">
-                    <div class="flip-front">
-                        <div class="hobby-icon">☀</div>
-                        <h3>Personal Interest 6</h3>
-                        <span class="small-text">
-                            Click to explore
-                        </span>
-                    </div>
-                    <div class="flip-back"
-                         aria-hidden="true">
-                        <h3>Your Hobby</h3>
-                        <p>Add your original description.</p>
-                        <span>↻</span>
-                    </div>
-                </div>
-            </button>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      TWO TRUTHS AND A LIE
 
      Your actual original statements.
@@ -2286,281 +2074,271 @@
      feedback, answer reveal and confetti.
 ======================================= -->
 
-<section id="two-truths" class="blue-section">
+    <section id="two-truths" class="blue-section">
 
-    <div class="quiz-container">
+        <div class="quiz-container">
 
-        <div class="section-heading reveal">
+            <div class="section-heading reveal">
 
-            <span class="eyebrow">
-                ✦ A little sneak peek into my life ✦
-            </span>
-
-            <h2>Two Truths &amp; a Lie</h2>
-
-            <p>
-                Think you know me? Two of these
-                statements are completely true,
-                and one is a lie.
-            </p>
-
-            <p>
-                Select the statement you think
-                is the lie!
-            </p>
-
-        </div>
-
-        <div class="quiz-grid">
-
-            <button class="quiz-card"
-                    data-answer="1"
-                    aria-pressed="false">
-
-                <div class="quiz-number">1</div>
-
-                <div class="hobby-icon">🌎</div>
-
-                <h3>Multi-State Living</h3>
-
-                <p>
-                    I have lived in four different
-                    U.S. states due to internships
-                    and co-ops during college.
-                    My engineering journey has
-                    taken me across the country,
-                    giving me diverse regional
-                    perspectives and adaptability.
-                </p>
-
-                <span class="quiz-label">
-                    Select this statement
+                <span class="eyebrow">
+                    ✦ A little sneak peek into my life ✦
                 </span>
 
-            </button>
-
-            <button class="quiz-card"
-                    data-answer="2"
-                    aria-pressed="false">
-
-                <div class="quiz-number">2</div>
-
-                <div class="hobby-icon">🤖</div>
-
-                <h3>Competitive Robotics</h3>
+                <h2>Two Truths &amp; a Lie</h2>
 
                 <p>
-                    I was on a competitive robotics
-                    team in high school and got to
-                    go to nationals one year.
-                    This experience ignited my
-                    passion for mechanical engineering
-                    and taught me invaluable lessons
-                    about design, teamwork,
-                    and perseverance.
+                    Think you know me? Two of these
+                    statements are completely true,
+                    and one is a lie.
                 </p>
-
-                <span class="quiz-label">
-                    Select this statement
-                </span>
-
-            </button>
-
-            <button class="quiz-card"
-                    data-answer="3"
-                    aria-pressed="false">
-
-                <div class="quiz-number">3</div>
-
-                <div class="hobby-icon">🍴</div>
-
-                <h3>Chef Knife Collection</h3>
 
                 <p>
-                    I collect professional chef knives
-                    and test new recipes every week.
-                    My collection includes handcrafted
-                    Japanese knives and European
-                    forged blades, and I maintain
-                    a cooking journal documenting
-                    every culinary experiment.
+                    Select the statement you think
+                    is the lie!
                 </p>
 
-                <span class="quiz-label">
-                    Select this statement
-                </span>
+            </div>
 
-            </button>
+            <div class="quiz-grid">
 
-        </div>
+                <button class="quiz-card" data-answer="1" aria-pressed="false">
 
-        <div class="quiz-actions">
+                    <div class="quiz-number">1</div>
 
-            <button id="reveal-answer" class="btn">
-                ✦ Click Here for the Answer!
-            </button>
+                    <div class="hobby-icon">🌎</div>
 
-        </div>
+                    <h3>Multi-State Living</h3>
 
-        <div id="quiz-answer"
-             class="quiz-answer"
-             aria-live="polite"
-             hidden>
+                    <p>
+                        I have lived in four different
+                        U.S. states due to internships
+                        and co-ops during college.
+                        My engineering journey has
+                        taken me across the country,
+                        giving me diverse regional
+                        perspectives and adaptability.
+                    </p>
 
-            <h3 id="quiz-result">The Big Reveal!</h3>
+                    <span class="quiz-label">
+                        Select this statement
+                    </span>
 
-            <p>
-                <strong>
-                    Statement #3 is the lie!
-                </strong>
-            </p>
+                </button>
 
-            <p>
-                While I do enjoy cooking and trying
-                new recipes, I don't collect
-                professional chef knives or cook
-                with such dedicated frequency.
-                The first two statements are
-                absolutely true—my co-ops and
-                internships really have taken me
-                to four different states, and
-                I did compete in robotics at the
-                national level during high school.
-            </p>
+                <button class="quiz-card" data-answer="2" aria-pressed="false">
 
-            <button id="reset-quiz"
-                    class="btn btn-outline">
-                ↻ Play Again
-            </button>
+                    <div class="quiz-number">2</div>
 
-        </div>
+                    <div class="hobby-icon">🤖</div>
 
-        <div class="quiz-invitation">
+                    <h3>Competitive Robotics</h3>
 
-            <h3>Want to play too?</h3>
+                    <p>
+                        I was on a competitive robotics
+                        team in high school and got to
+                        go to nationals one year.
+                        This experience ignited my
+                        passion for mechanical engineering
+                        and taught me invaluable lessons
+                        about design, teamwork,
+                        and perseverance.
+                    </p>
 
-            <p>
-                Send me your Two Truths and a Lie
-                on LinkedIn — I'll guess which
-                one is yours.
-            </p>
+                    <span class="quiz-label">
+                        Select this statement
+                    </span>
 
-            <!-- Replace this link with your
+                </button>
+
+                <button class="quiz-card" data-answer="3" aria-pressed="false">
+
+                    <div class="quiz-number">3</div>
+
+                    <div class="hobby-icon">🍴</div>
+
+                    <h3>Chef Knife Collection</h3>
+
+                    <p>
+                        I collect professional chef knives
+                        and test new recipes every week.
+                        My collection includes handcrafted
+                        Japanese knives and European
+                        forged blades, and I maintain
+                        a cooking journal documenting
+                        every culinary experiment.
+                    </p>
+
+                    <span class="quiz-label">
+                        Select this statement
+                    </span>
+
+                </button>
+
+            </div>
+
+            <div class="quiz-actions">
+
+                <button id="reveal-answer" class="btn">
+                    ✦ Click Here for the Answer!
+                </button>
+
+            </div>
+
+            <div id="quiz-answer" class="quiz-answer" aria-live="polite" hidden>
+
+                <h3 id="quiz-result">The Big Reveal!</h3>
+
+                <p>
+                    <strong>
+                        Statement #3 is the lie!
+                    </strong>
+                </p>
+
+                <p>
+                    While I do enjoy cooking and trying
+                    new recipes, I don't collect
+                    professional chef knives or cook
+                    with such dedicated frequency.
+                    The first two statements are
+                    absolutely true—my co-ops and
+                    internships really have taken me
+                    to four different states, and
+                    I did compete in robotics at the
+                    national level during high school.
+                </p>
+
+                <button id="reset-quiz" class="btn btn-outline">
+                    ↻ Play Again
+                </button>
+
+            </div>
+
+            <div class="quiz-invitation">
+
+                <h3>Want to play too?</h3>
+
+                <p>
+                    Send me your Two Truths and a Lie
+                    on LinkedIn — I'll guess which
+                    one is yours.
+                </p>
+
+                <!-- Replace this link with your
                  actual LinkedIn profile URL. -->
 
-            <a href="#contact" class="btn btn-outline">
-                Let's Connect →
-            </a>
+                <a href="#contact" class="btn btn-outline">
+                    Let's Connect →
+                </a>
+
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      ENGINEERING NOTEBOOK
 
      Keep hidden until you have an actual
      article or reflection to publish.
 ======================================= -->
 
-<section id="notebook" hidden>
+    <section id="notebook" hidden>
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading">
-
-            <span class="eyebrow">
-                Thoughts, experiments and lessons
-            </span>
-
-            <h2>The Engineering Notebook</h2>
-
-            <p>
-                A collection of things I've learned,
-                questions I've explored, and ideas
-                I've found interesting.
-            </p>
-
-        </div>
-
-        <div class="grid">
-
-            <article class="card notebook-card">
+            <div class="section-heading">
 
                 <span class="eyebrow">
-                    Professional Growth
+                    Thoughts, experiments and lessons
                 </span>
 
-                <h3>Article Title</h3>
+                <h2>The Engineering Notebook</h2>
 
-                <p>Add your completed article here.</p>
+                <p>
+                    A collection of things I've learned,
+                    questions I've explored, and ideas
+                    I've found interesting.
+                </p>
 
-                <details>
-                    <summary>Read More</summary>
-                    <div class="details-content">
-                        <p>Add your article content.</p>
-                    </div>
-                </details>
+            </div>
 
-            </article>
+            <div class="grid">
+
+                <article class="card notebook-card">
+
+                    <span class="eyebrow">
+                        Professional Growth
+                    </span>
+
+                    <h3>Article Title</h3>
+
+                    <p>Add your completed article here.</p>
+
+                    <details>
+                        <summary>Read More</summary>
+                        <div class="details-content">
+                            <p>Add your article content.</p>
+                        </div>
+                    </details>
+
+                </article>
+
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      EDIT HERE: CONTACT INFORMATION
 
      Replace placeholders with your actual
      LinkedIn, GitHub, email and resume.
 ======================================= -->
 
-<section id="contact">
+    <section id="contact">
 
-    <div class="container">
+        <div class="container">
 
-        <div class="section-heading reveal">
+            <div class="section-heading reveal">
 
-            <span class="eyebrow">
-                Ideas · Collaboration · Connections
-            </span>
+                <span class="eyebrow">
+                    Ideas · Collaboration · Connections
+                </span>
 
-            <h2>Let's Connect!</h2>
+                <h2>Let's Connect!</h2>
 
-            <p>
-                I'm always interested in connecting
-                with people who share an interest
-                in engineering, manufacturing,
-                technology, creativity, and
-                continuous learning.
-            </p>
-
-            <p>
-                Whether you'd like to discuss an
-                engineering project, exchange ideas,
-                or simply connect professionally,
-                I'd love to hear from you.
-            </p>
-
-        </div>
-
-        <div class="contact-grid">
-
-            <article class="card contact-card">
-
-                <div class="card-icon">in</div>
-
-                <h3>LinkedIn</h3>
-
-                <p class="small-text">
-                    Connect professionally
+                <p>
+                    I'm always interested in connecting
+                    with people who share an interest
+                    in engineering, manufacturing,
+                    technology, creativity, and
+                    continuous learning.
                 </p>
 
-                <!-- Example:
+                <p>
+                    Whether you'd like to discuss an
+                    engineering project, exchange ideas,
+                    or simply connect professionally,
+                    I'd love to hear from you.
+                </p>
+
+            </div>
+
+            <div class="contact-grid">
+
+                <article class="card contact-card">
+
+                    <div class="card-icon">in</div>
+
+                    <h3>LinkedIn</h3>
+
+                    <p class="small-text">
+                        Connect professionally
+                    </p>
+
+                    <!-- Example:
                      <a href="YOUR_LINKEDIN_URL"
                         class="btn"
                         target="_blank"
@@ -2569,55 +2347,58 @@
                      </a>
                 -->
 
-                <a href="www.linkedin.com/in/jordyn-bracey"> Connect with me!</a>
-                
+                    <p class="small-text">
+                        Add profile link
+                    </p>
 
-            </article>
+                </article>
 
-            <article class="card contact-card">
+                <article class="card contact-card">
 
-                <div class="card-icon">&lt;/&gt;</div>
+                    <div class="card-icon">&lt;/&gt;</div>
 
-                <h3>GitHub</h3>
+                    <h3>GitHub</h3>
 
-                <p class="small-text">
-                    Explore my code and projects
-                </p>
+                    <p class="small-text">
+                        Explore my code and projects
+                    </p>
 
-                <p class="small-text">
-                    Add GitHub link
-                </p>
+                    <p class="small-text">
+                        Add GitHub link
+                    </p>
 
-            </article>
+                </article>
 
-            <article class="card contact-card">
+                <article class="card contact-card">
 
-                <div class="card-icon">✉</div>
+                    <div class="card-icon">✉</div>
 
-                <h3>Email</h3>
+                    <h3>Email</h3>
 
-                <p class="small-text">
-                    Start a conversation 
-                </p>
+                    <p class="small-text">
+                        Start a conversation
+                    </p>
 
-                <a href="mailto:bracey.jordyn@gmail.com"
-                class="btn">
-                    bracey.jordyn@gmail.com
-                </a>
+                    <p class="small-text">
+                        Add professional email
+                    </p>
+                    <!-- EDIT HERE: Replace the placeholder address, then uncomment this link.
+                <a href="mailto:YOUR_EMAIL@example.com" class="btn">Send Me an Email</a>
+                -->
 
-            </article>
+                </article>
 
-            <article class="card contact-card">
+                <article class="card contact-card">
 
-                <div class="card-icon">▤</div>
+                    <div class="card-icon">▤</div>
 
-                <h3>Résumé</h3>
+                    <h3>Résumé</h3>
 
-                <p class="small-text">
-                    View my experience
-                </p>
+                    <p class="small-text">
+                        View my experience
+                    </p>
 
-                <!-- Example:
+                    <!-- Example:
                      <a href="assets/resume.pdf"
                         class="btn"
                         target="_blank">
@@ -2625,87 +2406,83 @@
                      </a>
                 -->
 
-                <p class="small-text">
-                    Add résumé PDF
-                </p>
+                    <p class="small-text">
+                        Add résumé PDF
+                    </p>
 
-            </article>
+                </article>
+
+            </div>
+
+            <p style="text-align:center;margin-top:30px">
+                Greater Houston Area, Texas
+            </p>
 
         </div>
 
-        <p style="text-align:center;margin-top:30px">
-            Greater Houston Area, Texas
-        </p>
+    </section>
 
-    </div>
-
-</section>
-
-<!-- ======================================
+    <!-- ======================================
      FOOTER AND HIDDEN EASTER EGG
 ======================================= -->
 
-<footer>
+    <footer>
 
-    <div class="logo" style="color:white">
-        JB<span>.</span>
-    </div>
+        <div class="logo" style="color:white">
+            JB<span>.</span>
+        </div>
 
-    <h2>Jordyn Bracey</h2>
-
-    <p>
-        Project Manager |
-        Mechanical Engineering Graduate
-    </p>
-
-    <p style="font-style:italic">
-        Curious. Solution-driven. Always learning.
-    </p>
-
-    <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#about">About Me</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-    <button class="hidden-gear"
-            id="easter-egg"
-            aria-label="Discover a hidden message"
-            aria-expanded="false">
-        ⚙
-    </button>
-
-    <div id="easter-message" hidden>
-
-        <strong>You found the hidden gear!</strong>
+        <h2>Jordyn Bracey</h2>
 
         <p>
-            Curiosity is one of my favorite
-            engineering tools. Looks like
-            we have something in common!
+            Project Manager |
+            Mechanical Engineering Graduate
         </p>
 
-        ✦
+        <p style="font-style:italic">
+            Curious. Solution-driven. Always learning.
+        </p>
 
-    </div>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#about">About Me</a>
+            <a href="#contact">Contact</a>
+        </div>
 
-    <p class="small-text">
-        Designed with curiosity, creativity,
-        and a little engineering.
-    </p>
+        <button class="hidden-gear" id="easter-egg" aria-label="Discover a hidden message" aria-expanded="false">
+            ⚙
+        </button>
 
-    <p class="small-text">
-        © <span id="year"></span> Jordyn Bracey
-    </p>
+        <div id="easter-message" hidden>
 
-</footer>
+            <strong>You found the hidden gear!</strong>
 
-<button id="back-top"
-        aria-label="Back to top">
-    ↑
-</button>
+            <p>
+                Curiosity is one of my favorite
+                engineering tools. Looks like
+                we have something in common!
+            </p>
+
+            ✦
+
+        </div>
+
+        <p class="small-text">
+            Designed with curiosity, creativity,
+            and a little engineering.
+        </p>
+
+        <p class="small-text">
+            © <span id="year"></span> Jordyn Bracey
+        </p>
+
+    </footer>
+
+    <button id="back-top" aria-label="Back to top">
+        ↑
+    </button>
 
 
     <!-- CONNECT JAVASCRIPT FILE -->

@@ -610,3 +610,124 @@ easterEgg.addEventListener("click", () => {
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
+
+/* =========================================
+   ENGINEERING WORKSHOP POP-UP GALLERIES
+========================================= */
+
+const workshopModal =
+    document.getElementById("workshop-modal");
+
+const workshopModalTitle =
+    document.getElementById("workshop-modal-title");
+
+const workshopModalContent =
+    document.getElementById("workshop-modal-content");
+
+const closeWorkshopButton =
+    document.getElementById("close-workshop");
+
+const workshopCategories =
+    document.querySelectorAll(".workshop-category");
+
+let lastWorkshopButton = null;
+
+
+/* Open selected project category */
+
+workshopCategories.forEach(category => {
+
+    category.addEventListener("click", () => {
+
+        const templateId =
+            category.dataset.workshop;
+
+        const selectedTemplate =
+            document.getElementById(templateId);
+
+        if (!selectedTemplate) {
+            console.error(
+                "Workshop category not found:",
+                templateId
+            );
+            return;
+        }
+
+        lastWorkshopButton = category;
+
+        workshopModalTitle.textContent =
+            selectedTemplate.dataset.title;
+
+        workshopModalContent.replaceChildren(
+            selectedTemplate.content.cloneNode(true)
+        );
+
+        workshopModal.showModal();
+
+        document.body.classList.add(
+            "workshop-open"
+        );
+
+        workshopModalContent.scrollTop = 0;
+
+        closeWorkshopButton.focus();
+
+    });
+
+});
+
+
+/* Close using the X button */
+
+closeWorkshopButton.addEventListener("click", () => {
+
+    workshopModal.close();
+
+});
+
+
+/* Close by clicking outside the window */
+
+workshopModal.addEventListener("click", event => {
+
+    if (event.target !== workshopModal) {
+        return;
+    }
+
+    const rectangle =
+        workshopModal.getBoundingClientRect();
+
+    const clickedOutside =
+
+        event.clientX < rectangle.left ||
+        event.clientX > rectangle.right ||
+        event.clientY < rectangle.top ||
+        event.clientY > rectangle.bottom;
+
+    if (clickedOutside) {
+
+        workshopModal.close();
+
+    }
+
+});
+
+
+/* Restore background scrolling and focus.
+   This also runs when Escape is pressed. */
+
+workshopModal.addEventListener("close", () => {
+
+    document.body.classList.remove(
+        "workshop-open"
+    );
+
+    if (lastWorkshopButton) {
+
+        lastWorkshopButton.focus({
+            preventScroll: true
+        });
+
+    }
+
+});
