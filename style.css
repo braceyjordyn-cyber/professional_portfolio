@@ -2675,3 +2675,167 @@ footer .small-text {
         min-height: 300px;
     }
 }
+
+
+/* =========================================
+   ENGINEERING WORKSHOP POPUP CONTENT
+========================================= */
+
+/* Popup header */
+
+.workshop-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 35px 40px 25px;
+    border-bottom: 1px solid var(--border);
+    background: var(--white);
+}
+
+.workshop-modal-header .eyebrow {
+    display: block;
+    margin-bottom: 12px;
+}
+
+.workshop-modal-header h2 {
+    margin: 0;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.2;
+    color: var(--deep-navy);
+}
+
+/* Close button */
+
+.modal-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--powder-blue);
+    color: var(--deep-navy);
+    font-size: 1.6rem;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+
+.modal-close:hover {
+    background: var(--deep-navy);
+    color: var(--white);
+    transform: rotate(90deg);
+}
+
+/* Scrollable popup content */
+
+.workshop-modal-content {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 35px 40px;
+    scroll-behavior: smooth;
+}
+
+/* Introductory description */
+
+.modal-intro {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    color: var(--body-text);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Empty project state */
+
+.workshop-empty {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 45px 35px;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: linear-gradient(
+        135deg,
+        var(--white),
+        var(--powder-blue)
+    );
+    text-align: center;
+}
+
+.empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    border-radius: 20px;
+    background: var(--white);
+    color: var(--steel-blue);
+    font-size: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.workshop-empty h3 {
+    margin-bottom: 15px;
+    color: var(--deep-navy);
+    font-size: 1.35rem;
+}
+
+.workshop-empty p {
+    max-width: 550px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: var(--body-text);
+}
+
+/* Popup footer */
+
+.workshop-modal-footer {
+    padding: 18px 40px;
+    border-top: 1px solid var(--border);
+    background: var(--white);
+    text-align: center;
+}
+
+.workshop-modal-footer p {
+    margin: 0;
+    color: var(--steel-blue);
+    font-size: .85rem;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 600px) {
+    .workshop-modal {
+        width: 94vw;
+        max-width: 94vw;
+        max-height: 92dvh;
+        border-radius: 18px;
+    }
+
+    .workshop-modal-header {
+        padding: 25px 20px;
+    }
+
+    .workshop-modal-content {
+        padding: 25px 20px;
+    }
+
+    .workshop-modal-footer {
+        padding: 15px 20px;
+    }
+
+    .workshop-empty {
+        padding: 30px 20px;
+    }
+}
+
