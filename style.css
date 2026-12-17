@@ -1726,3 +1726,390 @@ footer .small-text {
     }
 
 }
+
+/* =========================================
+   EDUCATION SECTION
+========================================= */
+
+#education {
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            var(--soft-blush),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            var(--ice-white),
+            var(--powder-blue)
+        );
+}
+
+/* Main university card */
+
+.education-card {
+    position: relative;
+
+    max-width: 1000px;
+    margin: 0 auto;
+
+    padding: 45px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px rgba(24, 59, 86, 0.09);
+
+    overflow: hidden;
+}
+
+/* Decorative top border */
+
+.education-card::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        var(--steel-blue),
+        var(--baby-blue),
+        var(--rose-gold)
+    );
+}
+
+
+/* =========================================
+   UNIVERSITY HEADER
+========================================= */
+
+.education-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.university-logo {
+    display: grid;
+    place-items: center;
+
+    width: 145px;
+    height: 145px;
+    flex-shrink: 0;
+
+    padding: 20px;
+
+    background: var(--ice-white);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+}
+
+.university-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.university-info {
+    min-width: 0;
+}
+
+.university-info h3 {
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: 2rem;
+    line-height: 1.3;
+
+    color: var(--deep-navy);
+    margin-bottom: 12px;
+}
+
+.degree-title {
+    color: var(--body-text);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.graduation-badge {
+    display: inline-block;
+
+    background: var(--powder-blue);
+    color: var(--deep-navy);
+
+    padding: 6px 16px;
+    border-radius: 25px;
+
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   GRADUATION AND GPA CARDS
+========================================= */
+
+.education-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.education-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px 20px;
+
+    background: linear-gradient(
+        135deg,
+        var(--powder-blue),
+        var(--ice-white)
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    text-align: center;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.education-stat:nth-child(2) {
+    background: linear-gradient(
+        135deg,
+        var(--soft-blush),
+        var(--white)
+    );
+}
+
+.education-stat:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(24, 59, 86, 0.1);
+}
+
+.education-icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+    color: var(--deep-navy);
+    margin-bottom: 10px;
+}
+
+.education-stat strong {
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    color: var(--deep-navy);
+}
+
+
+/* =========================================
+   ACADEMIC DESCRIPTION
+========================================= */
+
+.education-description {
+    margin: 35px 0;
+}
+
+.education-description h4,
+.education-skills h4 {
+    font-size: 1.15rem;
+    color: var(--deep-navy);
+    margin-bottom: 15px;
+}
+
+.education-description p {
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.education-skills {
+    padding: 25px 0;
+    margin-bottom: 20px;
+
+    border-top: 1px solid var(--border);
+}
+
+.education-skills .tag {
+    margin: 4px;
+    padding: 7px 14px;
+}
+
+
+/* =========================================
+   FUTURE EDUCATION CARD
+========================================= */
+
+.future-education {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+
+    max-width: 1000px;
+    margin: 30px auto 0;
+
+    padding: 35px;
+
+    background: linear-gradient(
+        135deg,
+        var(--white),
+        var(--soft-blush)
+    );
+
+    border: 1px solid var(--rose-gold);
+    border-radius: 22px;
+
+    box-shadow: var(--shadow);
+}
+
+.future-education-icon {
+    display: grid;
+    place-items: center;
+
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+
+    background: var(--white);
+    border: 1px solid var(--rose-gold);
+    border-radius: 50%;
+
+    color: var(--steel-blue);
+    font-size: 2rem;
+}
+
+.future-education h3 {
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+}
+
+.future-education p {
+    line-height: 1.8;
+}
+
+.future-badge {
+    display: inline-block;
+
+    padding: 6px 15px;
+
+    background: var(--white);
+    border: 1px solid var(--rose-gold);
+    border-radius: 20px;
+
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--deep-navy);
+}
+
+
+/* =========================================
+   MOBILE EDUCATION LAYOUT
+========================================= */
+
+@media (max-width: 760px) {
+
+    .education-card {
+        padding: 30px 22px;
+    }
+
+    .education-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .university-logo {
+        width: 115px;
+        height: 115px;
+    }
+
+    .university-info h3 {
+        font-size: 1.6rem;
+    }
+
+    .education-stats {
+        gap: 12px;
+    }
+
+    .education-stat {
+        padding: 20px 12px;
+    }
+
+    .future-education {
+        padding: 25px;
+        gap: 15px;
+    }
+
+    .future-education-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.4rem;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .education-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .future-education {
+        flex-direction: column;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .education-stat {
+        transition: none;
+    }
+
+    .education-stat:hover {
+        transform: none;
+    }
+
+}
