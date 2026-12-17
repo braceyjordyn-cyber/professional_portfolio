@@ -2113,3 +2113,14 @@ footer .small-text {
     }
 
 }
+
+/* Paragraph spacing within the engineering timeline */
+
+.timeline-item .details-content p {
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+.timeline-item .details-content p:last-child {
+    margin-bottom: 0;
+}
