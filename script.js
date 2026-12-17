@@ -731,3 +731,139 @@ workshopModal.addEventListener("close", () => {
     }
 
 });
+
+/* =========================================
+   BEYOND ENGINEERING
+   Flip cards and personal photo galleries
+========================================= */
+
+(function initializeHobbyGalleries() {
+
+    const hobbyCards =
+        document.querySelectorAll(".hobby-card");
+
+    hobbyCards.forEach(card => {
+
+        const front =
+            card.querySelector(".hobby-front");
+
+        const back =
+            card.querySelector(".hobby-back");
+
+        const flipButtons =
+            card.querySelectorAll(".hobby-flip-btn");
+
+        const photos =
+            card.querySelectorAll(".hobby-slider img");
+
+        const previousButton =
+            card.querySelector(".hobby-prev");
+
+        const nextButton =
+            card.querySelector(".hobby-next");
+
+        const counter =
+            card.querySelector(".hobby-counter");
+
+        let currentPhoto = 0;
+
+
+        /* =================================
+           FLIP THE HOBBY CARD
+        ================================= */
+
+        flipButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                const isFlipped =
+                    card.classList.toggle("flipped");
+
+                front.inert = isFlipped;
+                back.inert = !isFlipped;
+
+                const visibleSide =
+                    isFlipped ? back : front;
+
+                visibleSide.querySelector(
+                    ".hobby-flip-btn"
+                ).focus({
+                    preventScroll: true
+                });
+
+            });
+
+        });
+
+
+        /* =================================
+           DISPLAY THE SELECTED PHOTO
+        ================================= */
+
+        function showPhoto(index) {
+
+            if (photos.length === 0) {
+                return;
+            }
+
+            currentPhoto =
+                (index + photos.length) % photos.length;
+
+            photos.forEach((photo, photoIndex) => {
+
+                photo.hidden =
+                    photoIndex !== currentPhoto;
+
+            });
+
+            if (counter) {
+
+                counter.textContent =
+                    `${currentPhoto + 1} / ${photos.length}`;
+
+            }
+
+        }
+
+
+        /* =================================
+           PREVIOUS PHOTO
+        ================================= */
+
+        if (previousButton) {
+
+            previousButton.addEventListener("click", () => {
+
+                showPhoto(currentPhoto - 1);
+
+            });
+
+            previousButton.disabled = photos.length < 2;
+
+        }
+
+
+        /* =================================
+           NEXT PHOTO
+        ================================= */
+
+        if (nextButton) {
+
+            nextButton.addEventListener("click", () => {
+
+                showPhoto(currentPhoto + 1);
+
+            });
+
+            nextButton.disabled = photos.length < 2;
+
+        }
+
+
+        /* Display the first photograph */
+
+        showPhoto(0);
+
+    });
+
+})();

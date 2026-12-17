@@ -2206,3 +2206,321 @@ footer .small-text {
     }
 
 }
+/* =========================================
+   BEYOND ENGINEERING
+   Interactive personal scrapbook
+========================================= */
+
+#hobbies {
+    background:
+        radial-gradient(
+            circle at 5% 15%,
+            var(--soft-blush),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 95% 85%,
+            var(--baby-blue),
+            transparent 35%
+        ),
+        var(--ice-white);
+}
+
+/* Hobby gallery layout */
+
+.hobby-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Individual flip card */
+
+.hobby-card {
+    min-width: 0;
+    perspective: 1500px;
+}
+
+.hobby-inner {
+    position: relative;
+    width: 100%;
+    height: 540px;
+
+    transform-style: preserve-3d;
+    transition: transform 0.7s ease;
+}
+
+.hobby-card.flipped .hobby-inner {
+    transform: rotateY(180deg);
+}
+
+/* Shared front and back styling */
+
+.hobby-front,
+.hobby-back {
+    position: absolute;
+    inset: 0;
+
+    border: 1px solid var(--rose-gold);
+    border-radius: 24px;
+
+    box-shadow:
+        0 12px 35px rgba(24, 59, 86, 0.1);
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    overflow: hidden;
+}
+
+/* Front of the card */
+
+.hobby-front {
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+}
+
+.hobby-cover {
+    display: block;
+
+    width: 100%;
+    height: 55%;
+
+    object-fit: cover;
+    object-position: center;
+
+    background: var(--powder-blue);
+
+    border-bottom: 3px solid var(--rose-gold);
+}
+
+.hobby-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex: 1;
+    padding: 20px 22px;
+
+    text-align: center;
+    overflow-y: auto;
+}
+
+.hobby-decoration {
+    display: grid;
+    place-items: center;
+
+    width: 48px;
+    height: 48px;
+
+    margin-bottom: 12px;
+
+    background: var(--soft-blush);
+    border: 1px solid var(--rose-gold);
+    border-radius: 50%;
+
+    color: var(--deep-navy);
+    font-size: 1.5rem;
+}
+
+.hobby-card h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.4rem;
+    color: var(--deep-navy);
+    margin-bottom: 10px;
+}
+
+.hobby-card p {
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+/* Flip buttons */
+
+.hobby-flip-btn {
+    display: inline-block;
+
+    padding: 10px 20px;
+    margin-top: auto;
+
+    background: var(--deep-navy);
+    color: white;
+
+    border: 1px solid var(--deep-navy);
+    border-radius: 25px;
+
+    font-family: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.hobby-flip-btn:hover {
+    background: var(--steel-blue);
+    border-color: var(--steel-blue);
+}
+
+/* Back of the card */
+
+.hobby-back {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 25px;
+
+    background: linear-gradient(
+        145deg,
+        var(--white),
+        var(--soft-blush),
+        var(--powder-blue)
+    );
+
+    text-align: center;
+    transform: rotateY(180deg);
+
+    overflow-y: auto;
+}
+
+.hobby-back h3 {
+    margin-bottom: 15px;
+}
+
+.hobby-back p {
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   PERSONAL PHOTO SLIDESHOW
+========================================= */
+
+.hobby-slider {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.hobby-slider img {
+    display: block;
+
+    width: 100%;
+    height: 190px;
+
+    object-fit: cover;
+
+    padding: 6px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    box-shadow:
+        0 6px 15px rgba(24, 59, 86, 0.08);
+}
+
+.hobby-slider img[hidden] {
+    display: none !important;
+}
+
+/* Slideshow controls */
+
+.hobby-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.hobby-prev,
+.hobby-next {
+    display: grid;
+    place-items: center;
+
+    width: 35px;
+    height: 35px;
+
+    background: var(--white);
+    color: var(--deep-navy);
+
+    border: 1px solid var(--rose-gold);
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.hobby-prev:hover,
+.hobby-next:hover {
+    background: var(--deep-navy);
+    color: white;
+}
+
+.hobby-counter {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--deep-navy);
+}
+
+/* Decorative closing message */
+
+.hobby-closing-note {
+    margin: 45px auto 0;
+
+    text-align: center;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-size: 1.3rem;
+
+    color: var(--steel-blue);
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .hobby-gallery {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .hobby-gallery {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .hobby-inner {
+        height: 540px;
+    }
+
+    .hobby-back {
+        padding: 22px;
+    }
+
+    .hobby-closing-note {
+        font-size: 1.1rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hobby-inner,
+    .hobby-flip-btn,
+    .hobby-prev,
+    .hobby-next {
+        transition: none;
+    }
+
+}
