@@ -3007,15 +3007,67 @@ END EXAMPLE -->
                 <!-- Replace this link with your
                  actual LinkedIn profile URL. -->
 
-                <a href="#contact" class="btn btn-outline">
-                    Let's Connect →
-                </a>
+                <!-- Two Truths & a Lie: Connect Button -->
+                <button type="button" class="truth-connect-btn" id="openTruthPopup">
+                    Want to play too? Let's connect!
+                    <span aria-hidden="true">↗</span>
+                </button>
 
             </div>
 
         </div>
 
     </section>
+    <!-- PUT THE POPUP HTML HERE, AFTER THE SECTION -->
+    <!-- Two Truths & a Lie: Popup -->
+    <div class="truth-popup-overlay" id="truthPopup" aria-hidden="true">
+        <div class="truth-popup" role="dialog" aria-modal="true"
+            aria-labelledby="truthPopupTitle">
+
+            <button type="button" class="truth-popup-close"
+                    id="closeTruthPopup" aria-label="Close popup">
+                &times;
+            </button>
+
+            <div class="truth-popup-icon">✦</div>
+
+            <h2 id="truthPopupTitle">Your turn!</h2>
+            <p class="truth-popup-intro">
+                I've shared my two truths and a lie. Now it's your turn!
+                Fill in your three statements and send them my way.
+            </p>
+
+            <div class="truth-form">
+                <label for="truthOne">1. Your first statement</label>
+                <textarea id="truthOne" placeholder="Something interesting about you..." required></textarea>
+
+                <label for="truthTwo">2. Your second statement</label>
+                <textarea id="truthTwo" placeholder="Another interesting fact..." required></textarea>
+
+                <label for="truthThree">3. Your third statement</label>
+                <textarea id="truthThree" placeholder="One of these is a lie..." required></textarea>
+            </div>
+
+            <p class="truth-popup-note">
+                Don't tell me which one is the lie. I'll try to guess!
+            </p>
+
+            <button type="button" class="truth-copy-btn" id="copyTruthMessage">
+                <span aria-hidden="true">▢</span> Copy My Message
+            </button>
+
+            <p class="truth-copy-status" id="truthCopyStatus" aria-live="polite"></p>
+
+            <a href="https://www.linkedin.com/in/jordyn-bracey/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="truth-linkedin-btn"
+            id="truthLinkedInLink">
+                <span aria-hidden="true">in</span>
+                Message Me on LinkedIn
+            </a>
+        </div>
+    </div>
 
     <!-- ======================================
      ENGINEERING NOTEBOOK

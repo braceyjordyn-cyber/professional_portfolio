@@ -867,3 +867,96 @@ workshopModal.addEventListener("close", () => {
     });
 
 })();
+
+
+// TWO TRUTHS & A LIE - CONNECT POPUP
+
+const truthPopup = document.getElementById("truthPopup");
+const openTruthPopup = document.getElementById("openTruthPopup");
+const closeTruthPopup = document.getElementById("closeTruthPopup");
+
+const copyTruthMessage = document.getElementById("copyTruthMessage");
+const truthCopyStatus = document.getElementById("truthCopyStatus");
+
+// OPEN POPUP
+if (openTruthPopup && truthPopup) {
+    openTruthPopup.addEventListener("click", () => {
+        truthPopup.classList.add("active");
+        truthPopup.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+
+        document.getElementById("truthOne").focus();
+    });
+}
+
+// CLOSE POPUP
+function closeTruthModal() {
+    if (!truthPopup) return;
+
+    truthPopup.classList.remove("active");
+    truthPopup.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+}
+
+if (closeTruthPopup) {
+    closeTruthPopup.addEventListener("click", closeTruthModal);
+}
+
+// CLOSE WHEN CLICKING OUTSIDE THE CARD
+if (truthPopup) {
+    truthPopup.addEventListener("click", (event) => {
+        if (event.target === truthPopup) {
+            closeTruthModal();
+        }
+    });
+}
+
+// CLOSE WITH ESCAPE KEY
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" &&
+        truthPopup &&
+        truthPopup.classList.contains("active")) {
+        closeTruthModal();
+    }
+});
+
+// COPY PERSONALIZED MESSAGE
+if (copyTruthMessage) {
+    copyTruthMessage.addEventListener("click", async () => {
+        const statementOne = document.getElementById("truthOne").value.trim();
+        const statementTwo = document.getElementById("truthTwo").value.trim();
+        const statementThree = document.getElementById("truthThree").value.trim();
+
+        if (!statementOne || !statementTwo || !statementThree) {
+            truthCopyStatus.textContent =
+                "Please fill in all three statements first.";
+            return;
+        }
+
+        const message =
+`Hey Jordyn!
+
+I came across your portfolio and wanted to play Two Truths and a Lie!
+
+Here are mine:
+
+1. ${statementOne}
+2. ${statementTwo}
+3. ${statementThree}
+
+Can you guess which one is the lie?`;
+
+        try {
+            await navigator.clipboard.writeText(message);
+
+            truthCopyStatus.textContent =
+                "Message copied! Head over to LinkedIn and paste it into your message.";
+
+            copyTruthMessage.innerHTML =
+                "✓ Message Copied!";
+        } catch (error) {
+            truthCopyStatus.textContent =
+                "Couldn't copy automatically. Please check your browser permissions.";
+        }
+    });
+}

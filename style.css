@@ -2839,3 +2839,263 @@ footer .small-text {
     }
 }
 
+
+/* TWO TRUTHS & A LIE - CONNECT BUTTON */
+.truth-connect-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 24px;
+
+    background: #183B56;
+    color: #FFFFFF;
+    border: 1px solid #183B56;
+    border-radius: 30px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.truth-connect-btn:hover {
+    background: #568CB8;
+    border-color: #568CB8;
+    transform: translateY(-2px);
+}
+
+/* POPUP BACKGROUND */
+.truth-popup-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    background: rgba(24, 59, 86, 0.55);
+    backdrop-filter: blur(5px);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.truth-popup-overlay.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* POPUP CARD */
+.truth-popup {
+    position: relative;
+    width: 100%;
+    max-width: 470px;
+    max-height: 90vh;
+    overflow-y: auto;
+
+    padding: 38px 34px;
+    box-sizing: border-box;
+
+    background: #FFFFFF;
+    border: 1px solid #D8E2E8;
+    border-radius: 24px;
+
+    box-shadow: 0 20px 60px rgba(24, 59, 86, 0.20);
+
+    transform: translateY(15px);
+    transition: transform 0.3s ease;
+}
+
+.truth-popup-overlay.active .truth-popup {
+    transform: translateY(0);
+}
+
+/* CLOSE BUTTON */
+.truth-popup-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+
+    width: 34px;
+    height: 34px;
+
+    border: none;
+    border-radius: 50%;
+    background: #F4F8FC;
+    color: #344D62;
+
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.truth-popup-close:hover {
+    background: #DFEDF8;
+}
+
+/* POPUP CONTENT */
+.truth-popup-icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+    background: linear-gradient(135deg, #DFEDF8, #F5E5E5);
+    color: #568CB8;
+    font-size: 25px;
+}
+
+.truth-popup h2 {
+    margin: 0 0 10px;
+    color: #183B56;
+    font-size: 25px;
+    text-align: center;
+}
+
+.truth-popup-intro {
+    margin: 0 auto 24px;
+    max-width: 350px;
+
+    color: #64717D;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.truth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.truth-form label {
+    margin-top: 7px;
+    color: #183B56;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.truth-form textarea {
+    width: 100%;
+    min-height: 72px;
+    padding: 12px 14px;
+    box-sizing: border-box;
+
+    resize: vertical;
+
+    border: 1px solid #D8E2E8;
+    border-radius: 12px;
+    background: #F8FBFD;
+
+    color: #344D62;
+    font-family: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.truth-form textarea:focus {
+    outline: none;
+    border-color: #568CB8;
+    box-shadow: 0 0 0 3px rgba(86, 140, 184, 0.12);
+}
+
+.truth-form textarea::placeholder {
+    color: #9AAAB7;
+}
+
+.truth-popup-note {
+    margin: 15px 0 20px;
+    color: #8493A0;
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* COPY BUTTON */
+.truth-copy-btn,
+.truth-linkedin-btn {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 18px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.truth-copy-btn {
+    border: 1px solid #B9D8EF;
+    background: #DFEDF8;
+    color: #183B56;
+}
+
+.truth-copy-btn:hover {
+    background: #B9D8EF;
+}
+
+/* LINKEDIN BUTTON */
+.truth-linkedin-btn {
+    margin-top: 10px;
+    background: #183B56;
+    color: #FFFFFF;
+    border: 1px solid #183B56;
+}
+
+.truth-linkedin-btn:hover {
+    background: #568CB8;
+    border-color: #568CB8;
+    transform: translateY(-2px);
+}
+
+.truth-copy-status {
+    min-height: 16px;
+    margin: 9px 0 0;
+    color: #568CB8;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* MOBILE */
+@media (max-width: 520px) {
+    .truth-popup {
+        padding: 34px 22px 26px;
+        border-radius: 20px;
+    }
+
+    .truth-popup h2 {
+        font-size: 22px;
+    }
+
+    .truth-connect-btn {
+        width: 100%;
+    }
+}
